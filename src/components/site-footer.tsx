@@ -4,7 +4,6 @@ import {
   FacebookIcon,
   InstagramIcon,
   Logo,
-  Rx,
 } from "./ui";
 import { NewsletterForm } from "./newsletter-form";
 
@@ -14,7 +13,7 @@ function VerifiedSeal() {
     <svg
       viewBox="0 0 64 72"
       role="img"
-      aria-label="Verified pharmacy"
+      aria-label="Doctor licences checked"
       className="h-[70px] w-[62px] shrink-0"
     >
       <path
@@ -40,7 +39,7 @@ function VerifiedSeal() {
         fontWeight="700"
         fontFamily="var(--font-sans)"
       >
-        Verified
+        Licence
       </text>
       <text
         x="32"
@@ -51,7 +50,7 @@ function VerifiedSeal() {
         letterSpacing="0.08em"
         fontFamily="var(--font-mono)"
       >
-        PHARMACY
+        CHECKED
       </text>
       <circle cx="32" cy="48" r="8" fill="var(--color-seal-check)" />
       <path
@@ -100,7 +99,7 @@ function FooterColumn({
   links,
 }: {
   heading: string;
-  links: { label: string; href: string; rx?: boolean }[];
+  links: { label: string; href: string }[];
 }) {
   return (
     <div className="border-t border-dotted border-white/25 pt-7">
@@ -115,7 +114,6 @@ function FooterColumn({
               className="inline-flex items-baseline text-[16.5px] leading-[1.22] tracking-[-0.008em] text-white transition-colors duration-150 ease-standard hover:text-sage-soft"
             >
               {link.label}
-              {link.rx ? <Rx /> : null}
             </a>
           </li>
         ))}
@@ -142,14 +140,14 @@ export function SiteFooter() {
             <div className="flex items-center gap-2 md:absolute md:right-0">
               <a
                 href="#top"
-                aria-label="Good Life on Instagram"
+                aria-label="BetaLyfe on Instagram"
                 className="flex size-10 items-center justify-center rounded-full bg-charcoal-deep text-white transition-colors duration-150 ease-standard hover:bg-scrim"
               >
                 <InstagramIcon />
               </a>
               <a
                 href="#top"
-                aria-label="Good Life on Facebook"
+                aria-label="BetaLyfe on Facebook"
                 className="flex size-10 items-center justify-center rounded-full bg-charcoal-deep text-white transition-colors duration-150 ease-standard hover:bg-scrim"
               >
                 <FacebookIcon />
@@ -161,7 +159,7 @@ export function SiteFooter() {
             id="footer-title"
             className="mx-auto mt-16 max-w-[760px] text-center text-[length:clamp(2.3rem,1.15rem+3.6vw,4.05rem)] leading-[0.97] font-normal tracking-[-0.022em] text-balance text-white md:mt-24"
           >
-            Transform your health, transform your life
+            Healthcare that fits in your browser.
           </h2>
         </div>
 
@@ -180,25 +178,25 @@ export function SiteFooter() {
             <div className="mt-16 grid gap-8 sm:grid-cols-3 sm:gap-x-8">
               <div className="border-t border-dotted border-white/25 pt-7">
                 <h3 className="max-w-[240px] font-mono text-[10.5px] leading-[1.5] tracking-[0.08em] text-white/80 uppercase">
-                  For support &amp; questions about your order:
+                  For early access and general questions:
                 </h3>
                 <a
-                  href="mailto:care@goodlifemeds.com"
+                  href="mailto:hello@betalyfe.com.ng"
                   className="mt-6 inline-block text-[18px] leading-none text-white underline-offset-4 transition-colors duration-150 ease-standard hover:text-sage-soft hover:underline"
                 >
-                  care@goodlifemeds.com
+                  hello@betalyfe.com.ng
                 </a>
               </div>
               <div className="hidden sm:block" aria-hidden="true" />
               <div className="border-t border-dotted border-white/25 pt-7">
                 <h3 className="max-w-[200px] font-mono text-[10.5px] leading-[1.5] tracking-[0.08em] text-white/80 uppercase">
-                  For all other questions:
+                  For complaints and privacy:
                 </h3>
                 <a
-                  href="mailto:info@goodlifemeds.com"
+                  href="mailto:complaints@betalyfe.com.ng"
                   className="mt-6 inline-block text-[18px] leading-none text-white underline-offset-4 transition-colors duration-150 ease-standard hover:text-sage-soft hover:underline"
                 >
-                  info@goodlifemeds.com
+                  complaints@betalyfe.com.ng
                 </a>
               </div>
             </div>
@@ -216,14 +214,14 @@ export function SiteFooter() {
           <div className="min-w-0">
             <div className="relative flex h-[280px] flex-col overflow-hidden rounded-[10px] bg-sage px-4 pt-7 pb-7 sm:px-6 md:h-[332px]">
               <p className="type-eyebrow text-white/90">
-                Ready to get started?
+                Ready when you are
               </p>
               <a
                 href="#weight-loss"
                 className="mt-auto block rounded-[2px] focus-visible:outline-offset-4"
               >
                 <span className="block text-[length:clamp(1.6rem,0.5rem+2.35vw,2.7rem)] leading-[0.95] font-normal tracking-[-0.03em] whitespace-nowrap text-white">
-                  Find your treatment
+                  Join early access
                 </span>
               </a>
             </div>
@@ -233,7 +231,7 @@ export function SiteFooter() {
                 className="btn btn-white w-full justify-center gap-2.5 px-6 sm:w-[228px]"
               >
                 <ArrowIcon />
-                Member Login
+                Join early access
               </a>
             </div>
           </div>
@@ -243,7 +241,7 @@ export function SiteFooter() {
       {/* Legal bar on the cream canvas */}
       <div className="shell flex flex-col items-center gap-4 py-6 text-[13.5px] leading-[1.4] text-ink-warm md:flex-row md:flex-wrap md:justify-between md:gap-x-6">
         <p className="order-1 text-center md:text-left">
-          © 2026 Good Life Meds LLC. All rights reserved.
+          © 2026 BetaLyfe Health Ltd. All rights reserved.
         </p>
         <ul className="order-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 md:order-2">
           <li>
@@ -251,7 +249,7 @@ export function SiteFooter() {
               href="#faq"
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
-              Privacy Policy
+              Privacy notice
             </a>
           </li>
           <li>
@@ -259,7 +257,7 @@ export function SiteFooter() {
               href="#faq"
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
-              Terms &amp; Conditions
+              Terms of service
             </a>
           </li>
           <li>
@@ -267,7 +265,7 @@ export function SiteFooter() {
               href="#faq"
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
-              Telehealth Consent
+              Consent &amp; terms
             </a>
           </li>
         </ul>
@@ -276,7 +274,7 @@ export function SiteFooter() {
           className="order-2 inline-flex items-center gap-1.5 text-[13px] font-medium text-charcoal-deep md:order-3"
         >
           <PrivacyChoicesIcon />
-          Your Privacy Choices
+          Your privacy choices
         </a>
       </div>
     </footer>

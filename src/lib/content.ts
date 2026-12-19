@@ -1,7 +1,7 @@
 /**
- * Content for the Good Life Meds landing clone.
- * Copy, product names and structure mirror the reference page; imagery is
- * stored locally under /public so nothing hotlinks to the source.
+ * Landing-page copy for the BetaLyfe telehealth product.
+ * Layout and imagery mirror the reference page; copy is rewritten for the
+ * BetaLyfe video-care offer.
  */
 
 export type Product = {
@@ -52,63 +52,63 @@ export type Testimonial = {
 export const NAV_CATEGORIES: NavCategory[] = [
   {
     id: "weight-loss",
-    label: "Weight Loss",
+    label: "General Practice",
     href: "#weight-loss",
-    blurb: "GLP-1 and GIP treatments that support lasting weight loss.",
+    blurb: "Video GP visits for everyday, non-emergency care.",
     links: [
-      { name: "Compounded Tirzepatide", rx: true },
-      { name: "Compounded Semaglutide", rx: true },
-      { name: "Microdose GLP-1", rx: true },
-      { name: "Wegovy® Pill", rx: true },
-      { name: "Wegovy®", rx: true },
-      { name: "Ozempic®", rx: true },
-      { name: "Zepbound®", rx: true },
-      { name: "Mounjaro®", rx: true },
+      { name: "Fever and flu" },
+      { name: "Malaria and typhoid" },
+      { name: "Cough and sore throat" },
+      { name: "Stomach upset" },
+      { name: "Urinary infections" },
+      { name: "Headache and body pain" },
+      { name: "Minor allergies" },
+      { name: "Repeat prescription" },
     ],
-    viewLabel: "View Weight Loss",
+    viewLabel: "Explore GP care",
   },
   {
     id: "daily-wellness",
-    label: "Daily Wellness",
+    label: "Everyday Care",
     href: "#daily-wellness",
-    blurb: "Energy, recovery, and longevity support for every day.",
+    blurb: "Children, therapy, skin and long-term care, in one place.",
     links: [
-      { name: "NAD+ Injections", rx: true },
-      { name: "Microdose GLP-1", rx: true },
-      { name: "MIC + B12", rx: true },
-      { name: "Sermorelin", rx: true },
-      { name: "Glutathione", rx: true },
-      { name: "Slim Shot®", rx: true },
-      { name: "Vitamin B12", rx: true },
-      { name: "NAD+ Nasal Spray", rx: true },
+      { name: "Children under 12" },
+      { name: "Talking therapy" },
+      { name: "Sexual health" },
+      { name: "Skin review" },
+      { name: "Long-term care" },
+      { name: "Repeat prescriptions" },
+      { name: "Lab requests" },
+      { name: "Same-day notes" },
     ],
-    viewLabel: "View Daily Wellness",
+    viewLabel: "View Everyday Care",
   },
   {
     id: "sexual-health",
-    label: "Sexual Health",
+    label: "Talking Therapy",
     href: "#treatments",
-    blurb: "Discreet, provider-guided care for men and women.",
+    blurb: "Booked sessions for anxiety, burnout, low mood and grief.",
     links: [
-      { name: "Sildenafil", rx: true },
-      { name: "Tadalafil", rx: true },
-      { name: "Compounded Tadalafil + Sildenafil", rx: true },
-      { name: "Testosterone Support", rx: true },
+      { name: "Anxiety and panic" },
+      { name: "Burnout and low mood" },
+      { name: "Grief and loss" },
+      { name: "Sleep and relationships" },
     ],
-    viewLabel: "View Sexual Health",
+    viewLabel: "View Talking Therapy",
   },
   {
     id: "hair",
-    label: "Hair",
+    label: "Skin",
     href: "#treatments",
-    blurb: "Clinically guided options for thicker, healthier hair.",
+    blurb: "Photo-first advice for acne, eczema, rashes and scalp.",
     links: [
-      { name: "Hair Regrowth for Men", rx: true },
-      { name: "Hair Regrowth for Women", rx: true },
-      { name: "Oral Minoxidil", rx: true },
-      { name: "Topical Finasteride", rx: true },
+      { name: "Acne and marks" },
+      { name: "Eczema and dry skin" },
+      { name: "Hyperpigmentation" },
+      { name: "Rashes and scalp" },
     ],
-    viewLabel: "View Hair",
+    viewLabel: "View Skin",
   },
 ];
 
@@ -118,51 +118,44 @@ export const NAV_CATEGORIES: NavCategory[] = [
 
 export const WEIGHT_LOSS_PRODUCTS: Product[] = [
   {
-    name: "Compounded Tirzepatide",
-    rx: true,
-    tag: "GLP-1 + GIP INJECTION",
+    name: "Fever, cough and flu",
+    tag: "COMMON ILLNESS",
     image: "/images/product-tirzepatide.webp",
     alt: "Compounded Tirzepatide injection vial",
   },
   {
-    name: "Compounded Semaglutide",
-    rx: true,
-    tag: "GLP-1 INJECTION",
+    name: "Malaria and typhoid",
+    tag: "TESTING AND TREATMENT",
     image: "/images/product-semaglutide.webp",
     alt: "Compounded Semaglutide injection vial",
   },
   {
-    name: "Wegovy® Pill",
-    rx: true,
-    tag: "SAME FORMULA, PILL FORM",
+    name: "Cough and sore throat",
+    tag: "RESPIRATORY CARE",
     image: "/images/product-pill.png",
     alt: "Wegovy Pill treatment",
   },
   {
-    name: "Wegovy®",
-    rx: true,
-    tag: "FDA APPROVED FOR WEIGHT LOSS",
+    name: "Stomach upset",
+    tag: "DIGESTIVE CARE",
     image: "/images/product-pen-white.avif",
     alt: "Wegovy injection pen",
   },
   {
-    name: "Ozempic®",
-    rx: true,
-    tag: "EMPOWERING WEIGHT LOSS, ELEVATING HEALTH",
+    name: "Urinary infections",
+    tag: "UTI TESTING AND CARE",
     image: "/images/product-ozempic.avif",
     alt: "Ozempic injection pen",
   },
   {
-    name: "Zepbound®",
-    rx: true,
-    tag: "FDA APPROVED FOR WEIGHT LOSS",
+    name: "Headache and body pain",
+    tag: "SAME-DAY ADVICE",
     image: "/images/product-zepbound.webp",
     alt: "Zepbound injection pen",
   },
   {
-    name: "Mounjaro®",
-    rx: true,
-    tag: "FDA APPROVED FOR WEIGHT LOSS",
+    name: "Minor allergies",
+    tag: "ALLERGY SUPPORT",
     image: "/images/product-mounjaro.avif",
     alt: "Mounjaro injection pen",
   },
@@ -170,58 +163,50 @@ export const WEIGHT_LOSS_PRODUCTS: Product[] = [
 
 export const DAILY_WELLNESS_PRODUCTS: Product[] = [
   {
-    name: "NAD+ Injections",
-    rx: true,
-    tag: "BOOSTS CELLULAR HEALTH, INCREASES ENERGY. PROMOTES HEALTHY AGING.",
+    name: "Children under 12",
+    tag: "PAEDIATRICIAN · 25 MIN",
     image: "/images/product-nad.webp",
     alt: "NAD+ injection vial",
   },
   {
-    name: "Microdose GLP-1",
-    rx: true,
-    tag: "LOW DOSE GLP-1 INJECTION",
+    name: "Talking therapy",
+    tag: "45 MIN · BOOKED AHEAD",
     image: "/images/product-microdose.webp",
     alt: "Microdose GLP-1 injection vial",
   },
   {
-    name: "MIC+B12",
-    rx: true,
-    tag: "BOOST ENERGY, ENHANCE METABOLISM",
+    name: "Sexual health",
+    tag: "20 MIN · DISCREET",
     image: "/images/product-micb12.webp",
     alt: "MIC + B12 injection vial",
   },
   {
-    name: "Sermorelin",
-    rx: true,
-    tag: "GROWTH HORMONE PEPTIDE INJECTION",
+    name: "Skin review",
+    tag: "3 PHOTOS · 20 MIN",
     image: "/images/product-sermorelin.webp",
     alt: "Sermorelin injection vial",
   },
   {
-    name: "Glutathione",
-    rx: true,
-    tag: "ANTIOXIDANT FOR IMMUNE SUPPORT. PROMOTES DETOXIFICATION.",
+    name: "Long-term care",
+    tag: "REVIEW EVERY 4–12 WEEKS",
     image: "/images/product-glutathione.webp",
     alt: "Glutathione injection vial",
   },
   {
-    name: "Slim Shot®: Lipo(MIC), B12, L-Carnitine",
-    rx: true,
-    tag: "INCREASE ENERGY, BOOSTS METABOLISM",
+    name: "Repeat prescription",
+    tag: "NO CALL · ₦1,500",
     image: "/images/product-slimshot.webp",
     alt: "Slim Shot injection vial",
   },
   {
-    name: "Vitamin B12",
-    rx: true,
-    tag: "BOOSTS ENERGY, ASSISTS WITH BETTER MOOD, IMPROVES COGNITIVE FUNCTION.",
+    name: "Lab requests",
+    tag: "SENT TO ANY LICENSED LAB",
     image: "/images/product-b12.webp",
     alt: "Vitamin B12 injection vial",
   },
   {
-    name: "NAD+ Nasal Spray",
-    rx: true,
-    tag: "NEEDLE-FREE WAY TO SUPPORT ENERGY, BRAIN FUNCTION",
+    name: "Same-day notes",
+    tag: "EMAILED AFTER EVERY VISIT",
     image: "/images/product-nasal.avif",
     alt: "NAD+ nasal spray bottle",
   },
@@ -234,10 +219,10 @@ export const DAILY_WELLNESS_PRODUCTS: Product[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: "marissa",
-    name: "Marissa T.",
-    location: "Austin, TX",
+    name: "Say when we're wrong",
+    location: "Safety rule 01",
     quote:
-      "I finally feel like myself again. The intake took ten minutes, a provider reviewed it the next day, and my treatment arrived discreetly within the week.",
+      "If a case needs hands, a hospital or a scan, we stop the call, refund it in full and tell you plainly where to go next. No pretending we can do everything.",
     image: "/images/testimonial-large-1.webp",
     video: "/videos/testimonial-1.mp4",
     size: "lg",
@@ -245,10 +230,10 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "daniela",
-    name: "Daniela R.",
-    location: "Tampa, FL",
+    name: "One doctor, one patient",
+    location: "Safety rule 02",
     quote:
-      "Every step happened on my phone, on my schedule. Someone checked in after my first month and adjusted my plan — that follow-through made all the difference.",
+      "Every consultation is one doctor, one patient, twenty unhurried minutes. We do not double-book slots or chase queue targets.",
     image: "/images/testimonial-small-1.webp",
     video: "/videos/testimonial-3.mp4",
     size: "sm",
@@ -256,10 +241,10 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "carol",
-    name: "Carol M.",
-    location: "Portland, OR",
+    name: "Your record is yours",
+    location: "Safety rule 03",
     quote:
-      "At sixty-two I wanted a doctor who actually listened. My provider walked through my history, explained every option, and never once made me feel rushed.",
+      "Your notes are encrypted on servers in Nigeria and visible only to the clinicians who need them. Ask for a PDF export or deletion whenever you want.",
     image: "/images/testimonial-large-2.webp",
     video: "/videos/testimonial-2.mp4",
     size: "lg",
@@ -267,10 +252,10 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: "jenna",
-    name: "Jenna K.",
-    location: "Denver, CO",
+    name: "The price is the price",
+    location: "Safety rule 04",
     quote:
-      "Clear pricing, no surprise fees, and real people when I had questions. It is the first health program that has ever felt genuinely simple.",
+      "You see the full price before you book and pay once per visit. No subscription, no HMO paperwork, no pharmacy commission, no data sales.",
     image: "/images/testimonial-small-2.avif",
     video: "/videos/testimonial-4.mp4",
     size: "sm",
@@ -290,14 +275,14 @@ export const TESTIMONIAL_AVATARS = [
 
 export const ARTICLES: Article[] = [
   {
-    title: "What to Ask a Provider About Glutathione",
+    title: "What to Ask a Doctor Before a Video Visit",
     image: "/images/guide-1.avif",
     alt: "Man stretching in warm morning light",
     span: 1,
     ratio: "portrait",
   },
   {
-    title: "Semaglutide vs. Tirzepatide: What’s the Difference?",
+    title: "Fever, Cough or Flu: When Video Care Is Enough",
     image: "/images/guide-2.avif",
     alt: "Man drinking coffee from a white mug",
     span: 2,
@@ -305,21 +290,21 @@ export const ARTICLES: Article[] = [
     large: true,
   },
   {
-    title: "Alcohol and GLP-1 Medications: What You Need to Know",
+    title: "Malaria, Typhoid and the Tests You May Need First",
     image: "/images/guide-3.avif",
     alt: "Hand holding a glass of orange spritz at dusk",
     span: 1,
     ratio: "standard",
   },
   {
-    title: "Why Oral Dissolving Film Strips Are Changing Women’s Wellness",
+    title: "Why Some Skin Concerns Always Need an In-Person Exam",
     image: "/images/guide-4.avif",
     alt: "White wellness sachet on a warm brown backdrop",
     span: 1,
     ratio: "standard",
   },
   {
-    title: "Losing Hair? Here's What's Actually Normal",
+    title: "How to Prepare for a 20-Minute Video Consultation",
     image: "/images/guide-5.avif",
     alt: "Hands running through dark curly hair",
     span: 1,
@@ -333,24 +318,24 @@ export const ARTICLES: Article[] = [
 
 export const FAQS: { q: string; a: string }[] = [
   {
-    q: "Who is Good Life Meds?",
-    a: "Good Life Meds is a 100% online care platform connecting patients across all 50 states with licensed healthcare professionals and pharmacies. Whether you need support for weight loss, daily wellness, sexual health, or hair care, our simple online process pairs you with a provider licensed in your state who can recommend prescription options and have them delivered right to your door. Our mission is simple: simplifying the path to the Good Life — making happiness and healthiness easier to achieve.",
+    q: "What is BetaLyfe?",
+    a: "BetaLyfe is a video-first telehealth clinic. It connects you with MDCN-licensed doctors for consultations, starting with general practice and follow-up care. No queue, no commute, no rushed five minutes: one patient, one doctor, twenty unhurried minutes, with notes and any prescription emailed the same day. Not an app, not a marketplace — just care that fits your day.",
   },
   {
-    q: "What happens if I'm not approved for the medication?",
-    a: "If you are not prescribed the medication you selected, you will not be charged. Charges are only applied once a licensed provider approves your treatment plan.",
+    q: "What does a visit cost?",
+    a: "You see the full price before you book and pay once per visit. No subscription, no HMO paperwork, no hidden fees. Early-access members get their first visit free.",
   },
   {
-    q: "How long does it take to receive my medication?",
-    a: "Once your medical intake and health history form are reviewed and approved, your medication is delivered within 3–5 business days in discreet packaging.",
+    q: "How do prescriptions and lab tests work?",
+    a: "After a video visit, your doctor emails same-day notes and any prescription or lab request for you to use at any licensed pharmacy or lab. Medicines and tests are paid separately.",
   },
   {
-    q: "Does Good Life require insurance?",
-    a: "No. Insurance is never required. You get transparent, upfront pricing on every treatment, and you can pay directly through the platform.",
+    q: "Do I need insurance or a subscription?",
+    a: "No. You pay once per visit, with the price shown before you book. There are no subscriptions, and HMO or insurance claims are not part of the service.",
   },
   {
-    q: "Do all purchases include prescriptions and medications?",
-    a: "Yes. Every purchase includes an online medical review by a licensed provider and, if you're approved, your prescription and medication — with ongoing support for as long as you're a patient.",
+    q: "What can't video care treat?",
+    a: "Video care is not for emergencies (call 112), physical exams, scans, controlled drugs, antenatal care past twenty weeks, or infants under three months with fever. If in-person care is needed, we say so and refund the visit.",
   },
 ];
 
@@ -361,90 +346,90 @@ export const FAQS: { q: string; a: string }[] = [
 export const INTRO_FEATURES = [
   {
     icon: "stethoscope" as const,
-    title: "Trusted by doctors",
-    body: "Verified medications aligned to your distinct health needs, 100% sourced from US licensed pharmacies.",
+    title: "Verified by MDCN",
+    body: "Every doctor holds a current MDCN licence and folio, checked before their first slot.",
   },
   {
     icon: "flask" as const,
-    title: "Clinical experts",
-    body: "Your medical intake is reviewed by a licensed provider who ensures the medication is right for you before it is prescribed.",
+    title: "20-minute visits",
+    body: "Every video consultation runs twenty unhurried minutes, with no double-booking and no queue targets.",
   },
   {
     icon: "truck" as const,
-    title: "Fast & discreet delivery",
-    body: "Receive your medication in discreet packaging, with reliable shipping and prompt delivery right to your door.",
+    title: "Prescriptions by email",
+    body: "After the call, your prescription is emailed for any licensed pharmacy. We never sell medicines.",
   },
   {
     icon: "shield" as const,
-    title: "Safe, quality medications",
-    body: "All treatments are sourced from US-based, licensed pharmacies to ensure verified safety and consistent quality.",
+    title: "Your record stays yours",
+    body: "Notes are encrypted on servers in Nigeria, exportable as PDF, never sold, and never shared with advertisers.",
   },
 ];
 
 export const PROCESS_STEPS = [
   {
     index: "01",
-    title: "Simple Questionnaire",
-    body: "Choose the plan that fits your needs, then complete a free medical intake and health history form for review by a licensed provider.",
+    title: "Tell us what is wrong",
+    body: "Complete a short form about your symptoms, how long they have lasted and any current medication. Plain language is fine; no medical vocabulary needed.",
   },
   {
     index: "02",
-    title: "Provider Evaluation",
-    body: "Our licensed medical provider will review your medical history and determine if the medication is right for you and your needs.",
+    title: "Pick a doctor and time",
+    body: "Choose an MDCN-licensed doctor and a slot that suits you. You see the full price before you confirm, and you pay once per visit.",
   },
   {
     index: "03",
-    title: "Approved & Delivered",
-    body: "Your prescription gets approved and ships straight to your door in discreet packaging within 3–5 business days.",
+    title: "Talk and get your notes",
+    body: "Join the video call in your browser. Your notes and any prescription or lab request follow by email the same day.",
   },
 ];
 
 export const SAFETY_COPY: { heading: string; body: string }[] = [
   {
-    heading: "Prescription required",
-    body: "Every treatment is prescribed only after an online consultation with a licensed healthcare provider who decides whether a prescription is appropriate for you.",
+    heading: "Built for everyday care",
+    body: "Video visits suit common, non-emergency problems: fever, infections, pain, skin, prescriptions and follow-ups. If your case needs hands, imaging or a hospital, we say so and refund the visit.",
   },
   {
-    heading: "Compounded medications",
-    body: "Compounded drugs are prepared by state-licensed pharmacies and are not FDA-approved. The FDA does not review compounded medications for safety, effectiveness, or quality.",
+    heading: "What we cannot treat",
+    body: "Emergencies (call 112), anything needing a physical exam or scan, controlled drugs or opioids, antenatal care past twenty weeks, or infants under three months with fever.",
   },
   {
-    heading: "Individual results vary",
-    body: "Outcomes depend on your health history, adherence, and other factors. Talk with your provider about risks, side effects, and alternatives before starting treatment.",
+    heading: "What you leave with",
+    body: "Same-day notes and any prescription or lab request by email, for any licensed pharmacy or lab. Medicines and lab tests are paid separately.",
   },
 ];
 
 export const FOOTER_LINKS: { heading: string; links: { label: string; href: string; rx?: boolean }[] }[] = [
   {
-    heading: "Categories",
+    heading: "Services",
     links: [
-      { label: "Weight Loss", href: "#weight-loss" },
-      { label: "Daily Wellness", href: "#daily-wellness" },
-      { label: "Sexual Health", href: "#treatments" },
-      { label: "Hair", href: "#treatments" },
+      { label: "General practice", href: "#weight-loss" },
+      { label: "Everyday care", href: "#daily-wellness" },
+      { label: "Talking therapy", href: "#treatments" },
+      { label: "Skin", href: "#treatments" },
     ],
   },
   {
-    heading: "Popular",
+    heading: "Care",
     links: [
-      { label: "Compounded Tirzepatide", rx: true, href: "#weight-loss" },
-      { label: "NAD+ Nasal Spray", rx: true, href: "#daily-wellness" },
-      { label: "Sildenafil (Generic Viagra®)", rx: true, href: "#treatments" },
-      { label: "Hair Regrowth for Men", href: "#treatments" },
+      { label: "General practice visit", href: "#weight-loss" },
+      { label: "Talking therapy", href: "#daily-wellness" },
+      { label: "Sexual health care", href: "#treatments" },
+      { label: "Skin review with photos", href: "#daily-wellness" },
     ],
   },
   {
-    heading: "Resources",
+    heading: "Help & notes",
     links: [
-      { label: "Health Guide", href: "#health-guide" },
-      { label: "Help Center", href: "#faq" },
-      { label: "BMI Calculator", href: "#health-guide" },
-      { label: "TDEE Calculator", href: "#health-guide" },
-      { label: "Protein Calculator", href: "#health-guide" },
-      { label: "Water Intake Calculator", href: "#health-guide" },
-      { label: "Calorie Deficit Calculator", href: "#health-guide" },
-      { label: "Return Policy", href: "#faq" },
-      { label: "Shipping Policy", href: "#faq" },
+      { label: "Health notes", href: "#health-guide" },
+      { label: "Common questions", href: "#faq" },
+      { label: "Prices", href: "#health-guide" },
+      { label: "What we treat", href: "#health-guide" },
+      { label: "What we cannot treat", href: "#health-guide" },
+      { label: "Prescriptions and labs", href: "#health-guide" },
+      { label: "Records, privacy and PDFs", href: "#health-guide" },
+      { label: "Refund policy", href: "#faq" },
+      { label: "Join as a doctor", href: "#faq" },
     ],
   },
 ];

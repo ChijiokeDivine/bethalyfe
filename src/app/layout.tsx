@@ -26,14 +26,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   ),
-  title: "Good Life Meds — We're simplifying the path to the Good Life",
+  title: "BetaLyfe — A doctor on video. No waiting room.",
   description:
-    "Explore GLP-1 weight loss treatments and daily wellness essentials from Good Life Meds. A 100% online medical review by licensed providers, delivered discreetly to your door.",
-  applicationName: "Good Life Meds",
+    "BetaLyfe is a video-first telehealth clinic for consultations with MDCN-licensed Nigerian doctors. General practice and follow-up care, twenty unhurried minutes, notes the same day.",
+  applicationName: "BetaLyfe",
   openGraph: {
-    title: "Good Life Meds — We're simplifying the path to the Good Life",
+    title: "BetaLyfe — A doctor on video. No waiting room.",
     description:
-      "Weight loss, daily wellness, sexual health and hair treatments — reviewed online by licensed providers and delivered to your door.",
+      "Video doctor visits for everyday care, starting with general practice. Clear prices, no waiting room.",
     type: "website",
     images: [{ url: "/images/hero-poster.jpg", width: 1600, height: 900 }],
   },

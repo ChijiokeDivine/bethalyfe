@@ -1,4 +1,4 @@
-# Beta-Lyfe (betalyfe.com.ng) - Website Research Brief
+# BetaLyfe (betalyfe.com.ng) - Website Research Brief
 
 **Researched:** 19 December 2026  
 **Primary source:** [betalyfe.com.ng](https://betalyfe.com.ng/) - Home, About, Services, FAQ, Contact, plus shipped JS bundles and HTTP headers  
@@ -10,7 +10,7 @@
 
 ## 1. One-paragraph summary
 
-**Beta-Lyfe** is a pre-launch Nigerian telehealth concept: a video-first clinic for everyday medical care, built around "a doctor on video, without a waiting room." It plans to let patients in Lagos (and later anywhere in Nigeria with a phone signal) complete a short intake, pick an MDCN-licensed doctor and time, have a 20-minute browser-based consultation, and receive same-day notes plus an email prescription they can fill at any licensed pharmacy. The launch service is general practice (with follow-up); planned later services include paediatrics, talking therapy, sexual health, skin review, and long-term condition checks. The business model is free during a private beta, then pay-per-visit with no subscription, no HMO/insurance, no drug sales, and no pharmacy commission. The website is explicitly **not open**: no consultations are bookable, no doctors are on call, and the early-access form is a design prototype that transmits nothing.
+**BetaLyfe** is a pre-launch Nigerian telehealth concept: a video-first clinic for everyday medical care, built around "a doctor on video, without a waiting room." It plans to let patients in Lagos (and later anywhere in Nigeria with a phone signal) complete a short intake, pick an MDCN-licensed doctor and time, have a 20-minute browser-based consultation, and receive same-day notes plus an email prescription they can fill at any licensed pharmacy. The launch service is general practice (with follow-up); planned later services include paediatrics, talking therapy, sexual health, skin review, and long-term condition checks. The business model is free during a private beta, then pay-per-visit with no subscription, no HMO/insurance, no drug sales, and no pharmacy commission. The website is explicitly **not open**: no consultations are bookable, no doctors are on call, and the early-access form is a design prototype that transmits nothing.
 
 ---
 
@@ -29,9 +29,9 @@
 
 | Item | Detail from site |
 | --- | --- |
-| Brand | **Beta-Lyfe** (also written "Beta‑Lyfe" with a non-breaking hyphen) |
+| Brand | **BetaLyfe** (also written "Beta‑Lyfe" with a non-breaking hyphen) |
 | Domain | `betalyfe.com.ng` |
-| Legal/company name | **Beta-Lyfe Health Ltd** |
+| Legal/company name | **BetaLyfe Health Ltd** |
 | Stated registration | "Registered with the Corporate Affairs Commission (RC 7412089)" - shown only in the FAQ footer; not independently verified |
 | Category | Telehealth / online doctor consultations / video-first private clinic |
 | Stage | **Pre-launch / private beta not yet open**; "mid-build"; no public launch date |
@@ -44,8 +44,8 @@
 | Emergency routing | Call **112**; Lagos State line **767**; go to the nearest hospital |
 
 **Site metadata**
-- Home title: `Beta-Lyfe · Telehealth for Nigeria, in build`
-- Home description: "Beta-Lyfe is a telehealth platform being built in Lagos. Video consultations with licensed doctors. Not open yet - join the early-access list."
+- Home title: `BetaLyfe · Telehealth for Nigeria, in build`
+- Home description: "BetaLyfe is a telehealth platform being built in Lagos. Video consultations with licensed doctors. Not open yet - join the early-access list."
 
 ---
 
@@ -67,7 +67,7 @@
 ### [Analysis] What the site is really positioning against
 
 1. **The clinic queue as the default user experience** for minor illness in Lagos.
-2. **Telehealth as an app / marketplace / endless platform** - Beta-Lyfe rejects that language and focuses on one working clinical transaction.
+2. **Telehealth as an app / marketplace / endless platform** - BetaLyfe rejects that language and focuses on one working clinical transaction.
 3. **Low-trust health-tech hype** - the site uses radical honesty ("no launch yet," "we have no patients") as a differentiator.
 4. **Unsafe overreach by virtual care** - it publicly refuses emergencies, physical exams, controlled drugs, late pregnancy, and infants under three months with fever.
 
@@ -166,7 +166,7 @@ A consultation price covers the consultation, notes, and any prescription or lab
 
 | Partner type | At launch | Later | Commercial stance |
 | --- | --- | --- | --- |
-| Pharmacies | Prescription emailed/SMSed to patient; patient takes it to any licensed pharmacy in Nigeria | Direct sending and delivery with pharmacies around Lagos | **No commission** from pharmacies; Beta-Lyfe does not sell medicine |
+| Pharmacies | Prescription emailed/SMSed to patient; patient takes it to any licensed pharmacy in Nigeria | Direct sending and delivery with pharmacies around Lagos | **No commission** from pharmacies; BetaLyfe does not sell medicine |
 | Labs | Doctor writes a lab request the patient takes to any lab (malaria parasite, FBC, blood sugar, lipids, liver/kidney function, urinalysis) | Home sample collection; results routed back to the doctor automatically | Patient pays lab directly; reviewing results with a doctor is free after a paid consultation |
 
 ### 6.6 Payments and refunds (planned, not live)
@@ -176,7 +176,7 @@ A consultation price covers the consultation, notes, and any prescription or lab
 - Planned refund policy:
   - Cancel more than 2 hours ahead: **full refund**.
   - Doctor sends you elsewhere: **full refund**.
-  - Beta-Lyfe misses the slot: **full refund + free follow-up**.
+  - BetaLyfe misses the slot: **full refund + free follow-up**.
   - Patient misses the slot: **rebooked once at no charge**.
 - FAQ adds (unverified, future-state copy): refunds reach the bank in 2-5 working days; consultation cut short before 10 minutes is refunded or rebooked; receipt includes RC number and doctor's folio number.
 
@@ -193,9 +193,9 @@ A consultation price covers the consultation, notes, and any prescription or lab
 - Stable connection and a private room.
 - Patience with a beta and willingness to report what is wrong with it.
 
-**Recruitment status:** recruiting the first doctors; **no roster published**, "and we are not going to invent one." No doctor has seen a Beta-Lyfe patient yet.
+**Recruitment status:** recruiting the first doctors; **no roster published**, "and we are not going to invent one." No doctor has seen a BetaLyfe patient yet.
 
-### 6.8 What Beta-Lyfe says it will be
+### 6.8 What BetaLyfe says it will be
 
 - A registered private clinic operating by video, on weekday and Saturday hours.
 - Staffed only by doctors verified against the MDCN register.
@@ -244,7 +244,7 @@ A consultation price covers the consultation, notes, and any prescription or lab
 - Patients who expect antibiotics when not clinically justified.
 - Therapy patients in crisis (no crisis line).
 - Changing moles/lesions needing in-person dermatology.
-- Anyone wanting an app (there is no Beta-Lyfe app).
+- Anyone wanting an app (there is no BetaLyfe app).
 
 ---
 
@@ -288,7 +288,7 @@ A consultation price covers the consultation, notes, and any prescription or lab
 
 ## 10. Boundaries, safety rules, and non-goals
 
-### What Beta-Lyfe will never be (home page)
+### What BetaLyfe will never be (home page)
 
 - Not an emergency service.
 - Not a substitute for a physical examination or scan.
@@ -378,7 +378,7 @@ Do not state these as independently verified facts without checking:
 
 1. **Which content is canonical?** Is the FAQ page accidentally copied from a post-launch version, or is it a forward-looking target state? Align or label it before publishing.
 2. **What is the actual build status?** No `/#building` section exists; no launch date is published.
-3. **Legal/regulatory structure:** Is Beta-Lyfe Health Ltd registered with CAC, and is it registered/licensed as a private clinic? What MDCN telemedicine and prescribing rules apply to a video-only clinic in Nigeria?
+3. **Legal/regulatory structure:** Is BetaLyfe Health Ltd registered with CAC, and is it registered/licensed as a private clinic? What MDCN telemedicine and prescribing rules apply to a video-only clinic in Nigeria?
 4. **Data protection:** Update "NDPR" references to reflect the Nigeria Data Protection Act 2023 / NDPC regime, publish a real privacy policy and terms, and build a lawful intake/consent flow.
 5. **Form backend:** The contact form currently transmits nothing. A real launch needs storage, consent records, deletion workflow, and anti-spam.
 6. **Doctor supply and partner deals:** Who has actually been recruited? Which pharmacies/labs, if any, have signed?
@@ -393,11 +393,11 @@ Do not state these as independently verified facts without checking:
 
 ### Safe canonical facts
 
-- Beta-Lyfe is a **pre-launch** Lagos telehealth concept, not an operating clinic.
+- BetaLyfe is a **pre-launch** Lagos telehealth concept, not an operating clinic.
 - It plans **video GP consultations** in the browser, starting with general practice and follow-up.
 - Beta is **free**; planned GP price is **₦3,500** for 20 minutes; follow-up is **₦2,000** for 15 minutes.
 - Payments are **pay-per-visit**, no subscription, no HMO/insurance.
-- Prescriptions are planned by email/SMS for **any licensed pharmacy**; Beta-Lyfe does not sell medicines and plans no pharmacy commission.
+- Prescriptions are planned by email/SMS for **any licensed pharmacy**; BetaLyfe does not sell medicines and plans no pharmacy commission.
 - Four-person team; founder Bunmi Adeyemi; clinical lead Dr. Amaka Obi; psychology lead Dr. Ngozi Eze; patient care Halima Sule.
 - Office: 14B Adeola Odeku Street, Victoria Island, Lagos; an office, not a clinic.
 - Planned hours: Mon-Fri 08:00-20:00; Sat 09:00-15:00; closed Sunday/holidays.
@@ -409,7 +409,7 @@ Do not state these as independently verified facts without checking:
 
 ### Never say (without verification)
 
-- "Beta-Lyfe is live / taking patients / has 14 doctors / has 9 partner pharmacies / has 2 partner labs."
+- "BetaLyfe is live / taking patients / has 14 doctors / has 9 partner pharmacies / has 2 partner labs."
 - "Median wait is 18 minutes" or "20% of consultations end without a prescription."
 - "Registered clinic" or "CAC RC 7412089" as confirmed fact.
 - "Call 0800 300 4400 to book a consultation."
@@ -437,7 +437,7 @@ Do not state these as independently verified facts without checking:
 | Contact | https://betalyfe.com.ng/contact | Contact channels, early-access form fields and consent, office description, planned opening hours, top 3 questions |
 | JS bundles | `/assets/routes-BCQ6PZv3.js`, `about-B3RpFjgq.js`, `services-CYIt6zta.js`, `faq-DqMQ-PvP.js`, `contact-CsRXWw4g.js`, `index-CK4LnqDv.js` | Hidden FAQ answers, prototype disclosure after form submit, internal links, hash targets, absence of `#building` |
 | HTTP / site checks | `https://betalyfe.com.ng/` headers; `/robots.txt`; `/sitemap.xml` | Vercel-hosted; HTTP 200; no robots.txt or sitemap.xml (404); no `id="building"` section on home |
-| Independent web search | Search attempts for "Beta-Lyfe", "betalyfe.com.ng", "Beta-Lyfe Health Ltd", "Bunmi Adeyemi" | No usable independent results returned; company/team claims remain unverified |
+| Independent web search | Search attempts for "BetaLyfe", "betalyfe.com.ng", "BetaLyfe Health Ltd", "Bunmi Adeyemi" | No usable independent results returned; company/team claims remain unverified |
 
 ---
 

@@ -9,18 +9,18 @@ import { ArrowIcon } from "./ui";
  */
 const PROOFS = [
   {
-    value: "All 50 states",
-    label: "Licensed providers available nationwide",
+    value: "MDCN checked",
+    label: "Every doctor is licence-verified before their first slot",
     pos: "left-[61.3%] top-[16.9%] h-[14.4%] w-[25%]",
   },
   {
-    value: "100% online",
-    label: "No waiting rooms, no clinics",
+    value: "20 minutes",
+    label: "One doctor, one patient, no queue",
     pos: "left-[14.4%] top-[53.6%] h-[10.7%] w-[33.5%]",
   },
   {
-    value: "3–5 days",
-    label: "Typical delivery to your door in discreet packaging",
+    value: "One price",
+    label: "Pay once per visit, no subscription, no HMO claims",
     pos: "left-[73.1%] top-[53.6%] h-[19.4%] w-[39.5%]",
   },
 ];
@@ -86,7 +86,7 @@ export function MedicalSection() {
               id="medical-title"
               className="type-section max-w-[560px] text-charcoal-deep"
             >
-              Medical support, on your terms.
+              Video care, on your own terms.
             </h2>
             <div
               aria-hidden="true"
@@ -94,16 +94,16 @@ export function MedicalSection() {
             />
             <div className="mt-6 max-w-[345px]">
               <p className="text-body-lg leading-[1.35] text-charcoal-deep">
-                Medical Review, 100% Online
+                General practice, 100% online
               </p>
               <p className="mt-4 text-body-lg leading-[1.42] text-ink-warm">
-                At Good Life, licensed medical professionals conduct a review of
-                your medical intake form to ensure the medication is right for
-                you – giving you clarity, confidence, and control.
+                A short intake tells your doctor what is wrong before the call.
+                Then twenty unhurried minutes to ask questions, get a clear plan,
+                and leave with same-day notes.
               </p>
               <a href="#weight-loss" className="btn btn-dark mt-9">
                 <ArrowIcon />
-                Find your treatment
+                Join early access
               </a>
             </div>
           </div>

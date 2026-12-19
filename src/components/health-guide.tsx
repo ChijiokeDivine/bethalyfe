@@ -17,7 +17,7 @@ export function HealthGuide() {
           id="guide-title"
           className="type-mega text-center text-charcoal-deep"
         >
-          Health Guide
+          Health Notes
         </h2>
 
         <div className="mt-10 grid gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-x-6">
@@ -25,14 +25,14 @@ export function HealthGuide() {
           <div className="lg:col-span-3">
             <div className="border-t border-dotted border-charcoal-deep/55 pt-4">
               <h3 className="type-feature max-w-[280px] text-charcoal-deep">
-                Expert insights on health, wellness, and modern care.
+                Plain answers about everyday care.
               </h3>
               <p className="mt-4 max-w-[270px] text-[16px] leading-[1.45] text-ink-warm">
-                Explore expert-backed articles, product tips, and real stories
-                designed to help you live and feel your best.
+                Read practical notes on common symptoms, what video care can
+                handle, and how to get the most from a twenty-minute visit.
               </p>
               <a href="#health-guide" className="btn btn-dark mt-8">
-                View all posts
+                View all notes
               </a>
             </div>
           </div>

@@ -25,7 +25,7 @@ export function NewsletterForm() {
           name="email"
           required
           autoComplete="email"
-          placeholder="Your email..."
+          placeholder="Email for early access"
           aria-describedby="newsletter-status"
           onChange={() => {
             if (done) setDone(false);
@@ -37,7 +37,7 @@ export function NewsletterForm() {
           className="inline-flex h-12 shrink-0 items-center gap-2 rounded-[2px] pl-2 text-[18px] leading-none font-medium text-white transition-colors duration-150 ease-standard hover:text-sage-soft focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream"
         >
           <ArrowIcon className="size-4" />
-          Subscribe
+          Join list
         </button>
       </div>
       <p
@@ -46,7 +46,7 @@ export function NewsletterForm() {
         aria-live="polite"
         className="mt-2.5 min-h-5 text-[13px] leading-5 text-sage-soft"
       >
-        {done ? "Thank you — you're on the list for health notes and updates." : ""}
+        {done ? "Thank you — you're on the list for early-access news." : ""}
       </p>
     </form>
   );

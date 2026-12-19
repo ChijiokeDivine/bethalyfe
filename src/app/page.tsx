@@ -32,31 +32,31 @@ export default function Home() {
         <ProductShowcase
           id="weight-loss"
           index="01"
-          title="Weight Loss"
+          title="General Practice"
           tone="dark"
           accent="sage"
           background="/images/weight-bg.webp"
-          description="Discover the power of GLP-1 and GIP medications to support your weight loss journey. Start today and move towards a healthier, more fulfilling life."
+          description="Everyday, non-emergency care by video with a licensed Nigerian doctor. Fever, malaria, infections, pain and repeat prescriptions, handled without the trip."
           products={WEIGHT_LOSS_PRODUCTS}
-          subLead="Achieve your"
-          subAccent="weight loss goals"
-          subCopy="Explore our weight loss medications to learn how they work, or complete a quick medical intake to get personalized guidance from a licensed provider."
-          exploreLabel="Explore Weight Loss"
+          subLead="See a doctor"
+          subAccent="on your own time"
+          subCopy="See what every visit includes, what video care cannot treat, and the price before you book. No subscription, no HMO paperwork, no surprises."
+          exploreLabel="Explore GP services"
         />
 
         <ProductShowcase
           id="daily-wellness"
           index="02"
-          title="Daily Wellness"
+          title="Everyday Care"
           tone="light"
           accent="clay"
           background="/images/wellness-bg.webp"
-          description="Explore our daily wellness essentials designed to boost confidence, support energy, and help you feel your best every day."
+          description="Children, minds, sexual health, skin and long-term conditions. Each service gets its own doctor, price and twenty-minute standard."
           products={DAILY_WELLNESS_PRODUCTS}
-          subLead="Improve your"
-          subAccent="daily wellness"
-          subCopy="Get clarity on your options. Browse our medical-grade daily wellness treatments, or complete your intake to receive tailored recommendations from a licensed provider."
-          exploreLabel="Explore Daily Wellness"
+          subLead="Care beyond"
+          subAccent="the GP visit"
+          subCopy="Everyday care extends the same model beyond general practice: clear prices, booked time, and a doctor who follows the thread from one visit to the next."
+          exploreLabel="Explore everyday care"
         />
 
         <Testimonials />

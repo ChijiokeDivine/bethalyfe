@@ -16,15 +16,15 @@ export function Faq() {
           id="faq-title"
           className="type-sub max-w-[440px] text-charcoal-deep lg:ml-[104px]"
         >
-          Frequently asked questions
+          Questions, answered plainly
         </h2>
 
         <div className="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-12 lg:gap-x-6">
           {/* Supporting copy + pills image */}
           <div className="lg:col-span-3 lg:col-start-3">
             <p className="max-w-[310px] text-[20px] leading-[1.3] font-normal tracking-[-0.01em] text-charcoal-deep">
-              Find answers to common questions about our medication
-              subscriptions and medical review process.
+              Straight answers about video visits, prescriptions, records,
+              pricing and what we cannot treat.
             </p>
             <Image
               src="/images/faq-pills.avif"

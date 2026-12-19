@@ -21,7 +21,7 @@ function MegaPanel({
     <div
       id={`nav-panel-${category.id}`}
       role="region"
-      aria-label={`${category.label} treatments`}
+      aria-label={`${category.label} services`}
       className="rounded-[10px] bg-cream p-2.5 text-charcoal-deep shadow-xl ring-1 ring-scrim/10"
     >
       <div className="grid gap-6 rounded-[6px] p-5 sm:grid-cols-[220px_1fr] md:p-6">
@@ -112,7 +112,7 @@ export function SiteHeader() {
         <div className="relative flex h-full items-center justify-between pl-4 sm:pl-6">
           <a
             href="#top"
-            aria-label="Good Life — back to top"
+            aria-label="BetaLyfe — back to top"
             onClick={closeMenu}
             className="shrink-0 rounded-[2px] text-white"
           >
@@ -172,7 +172,7 @@ export function SiteHeader() {
               className="mr-[1.5px] hidden h-[51px] items-center justify-center gap-2 rounded-[2px] bg-charcoal-deep px-6 text-[16px] leading-none font-medium text-white transition-colors duration-150 ease-standard hover:bg-scrim sm:inline-flex"
             >
               <User aria-hidden="true" className="size-3.5" strokeWidth={1.6} />
-              Login
+              Join beta
             </a>
             <button
               type="button"
@@ -244,7 +244,7 @@ export function SiteHeader() {
               onClick={closeMobile}
               className="btn btn-dark w-full"
             >
-              Find your treatment
+              Join early access
               <ArrowIcon />
             </a>
             <a
@@ -253,7 +253,7 @@ export function SiteHeader() {
               className="btn btn-quiet w-full"
             >
               <User aria-hidden="true" className="size-4" strokeWidth={1.6} />
-              Login
+              Join beta
             </a>
           </div>
         </div>

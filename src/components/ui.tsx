@@ -15,7 +15,7 @@ export function Logo({ className }: { className?: string }) {
         className,
       )}
     >
-      Good Life
+      BetaLyfe
     </span>
   );
 }

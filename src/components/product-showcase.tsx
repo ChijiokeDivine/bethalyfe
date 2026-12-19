@@ -137,7 +137,7 @@ export function ProductShowcase({
             ref={scrollerRef}
             id={`${id}-scroller`}
             role="group"
-            aria-label={`${title} treatments`}
+            aria-label={`${title} services`}
             tabIndex={0}
             onScroll={sync}
             className="no-scrollbar mt-9 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth scroll-pl-5 px-5 pt-1 pb-1 focus-visible:outline-offset-[-2px] md:mt-[84px] md:scroll-pl-2.5 md:px-2.5"
@@ -180,7 +180,7 @@ export function ProductShowcase({
                         href="#footer"
                         className={cn("btn h-11 px-2 text-[15px]", accentButton(accent))}
                       >
-                        Get started
+                        Join beta list
                       </a>
                       <button
                         type="button"
@@ -189,7 +189,7 @@ export function ProductShowcase({
                         className="btn btn-quiet h-11 px-2 text-[15px]"
                       >
                         <ArrowIcon className="size-3.5" />
-                        Learn more
+                        See details
                       </button>
                     </div>
                   </div>
@@ -201,7 +201,7 @@ export function ProductShowcase({
                   aria-haspopup="dialog"
                   className="mx-auto mt-3 inline-flex h-7 items-center rounded-[2px] bg-charcoal/65 px-2.5 font-mono text-[9.5px] leading-none tracking-[0.07em] text-white uppercase backdrop-blur-sm transition-colors duration-150 ease-standard hover:bg-charcoal/90 md:text-[10px]"
                 >
-                  Important safety information
+                  What this visit includes
                   <span className="sr-only"> for {product.name}</span>
                 </button>
               </article>
@@ -212,7 +212,7 @@ export function ProductShowcase({
           <div className="mt-7 flex items-center justify-center gap-0.5">
             <button
               type="button"
-              aria-label="Previous treatments"
+              aria-label="Previous services"
               aria-controls={`${id}-scroller`}
               onClick={() => scrollByCard(-1)}
               disabled={!canPrev}
@@ -227,7 +227,7 @@ export function ProductShowcase({
             </button>
             <button
               type="button"
-              aria-label="Next treatments"
+              aria-label="Next services"
               aria-controls={`${id}-scroller`}
               onClick={() => scrollByCard(1)}
               disabled={!canNext}
@@ -270,7 +270,7 @@ export function ProductShowcase({
           </a>
           <div>
             <a href="#footer" className="btn btn-dark mt-5">
-              Get started today
+              Join early access
             </a>
           </div>
         </div>
@@ -287,13 +287,13 @@ export function ProductShowcase({
           <div className="relative max-h-[min(720px,calc(100dvh-32px))] overflow-y-auto rounded-[10px] bg-cream p-6 text-charcoal-deep md:p-8">
             <button
               type="button"
-              aria-label="Close safety information"
+              aria-label="Close service notes"
               onClick={closeSafety}
               className="absolute top-4 right-4 flex size-10 items-center justify-center rounded-full text-charcoal-deep/70 transition-colors duration-150 ease-standard hover:bg-cream-2 hover:text-charcoal-deep"
             >
               <X aria-hidden="true" className="size-5" strokeWidth={1.6} />
             </button>
-            <p className="type-eyebrow text-sage">Important safety information</p>
+            <p className="type-eyebrow text-sage">Service notes</p>
             <h2
               id="safety-dialog-title"
               className="mt-2 max-w-[85%] text-[26px] leading-[1.1] font-normal tracking-[-0.02em] text-charcoal-deep"
@@ -318,8 +318,8 @@ export function ProductShowcase({
               ))}
             </div>
             <p className="mt-5 text-[13px] leading-[1.5] text-ink-muted">
-              This summary is not a substitute for the medication guide or
-              advice from your licensed provider.
+              This is service information, not medical advice. If you are
+              unsure, book a visit and ask a doctor.
             </p>
             <button
               type="button"

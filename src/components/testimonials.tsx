@@ -37,7 +37,7 @@ function Tile({
       type="button"
       onClick={() => onOpen(testimonial)}
       aria-haspopup="dialog"
-      aria-label={`Play video testimonial from ${testimonial.name}, ${testimonial.location}`}
+      aria-label={`Play video for ${testimonial.name}, ${testimonial.location}`}
       className={cn(
         "group relative block w-full overflow-hidden rounded-[10px] bg-cream-2",
         isLarge ? "aspect-[338/508]" : "aspect-[221/332]",
@@ -86,7 +86,7 @@ export function Testimonials() {
             id="stories-title"
             className="type-sub text-charcoal-deep lg:col-span-6 lg:col-start-7 lg:row-start-1 lg:pt-[86px]"
           >
-            Trusted by{" "}
+            Designed around the{" "}
             <span
               aria-hidden="true"
               className="mr-1 inline-flex translate-y-[-4px] items-center align-middle"
@@ -113,8 +113,8 @@ export function Testimonials() {
                 </span>
               ))}
             </span>
-            <br className="hidden lg:block" /> thousands of customers
-            <br className="hidden lg:block" /> nationwide
+            <br className="hidden lg:block" /> patient, not the queue
+            <br className="hidden lg:block" /> or the paperwork
           </h2>
 
           {/* Left pair: tall portrait + short portrait, bottom aligned */}
@@ -167,7 +167,7 @@ export function Testimonials() {
               preload="metadata"
             />
             <div className="flex flex-col p-6 md:p-9">
-              <p className="type-eyebrow text-sage">Customer story</p>
+              <p className="type-eyebrow text-sage">How we work</p>
               <h2
                 id="testimonial-dialog-title"
                 className="mt-3 text-[26px] leading-[1.1] font-normal tracking-[-0.02em] text-charcoal-deep"
@@ -182,8 +182,8 @@ export function Testimonials() {
                 &ldquo;{active.quote}&rdquo;
               </blockquote>
               <p className="mt-5 text-[13px] leading-[1.5] text-ink-muted">
-                Individual results vary. This patient was prescribed treatment
-                after a review by a licensed provider.
+                These are the rules we design the service around, not patient
+                results or outcome claims.
               </p>
               <button
                 type="button"

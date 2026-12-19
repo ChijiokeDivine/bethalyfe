@@ -52,7 +52,7 @@ export function IntroSection() {
                 id="intro-title"
                 className="type-section max-w-[560px] text-charcoal-deep"
               >
-                Making happiness and healthiness easy to achieve
+                Care that fits your day, not a waiting room
               </h2>
               <div className="mt-8 max-w-[470px] lg:mt-12">
                 <div
@@ -60,12 +60,12 @@ export function IntroSection() {
                   className="border-t border-dotted border-charcoal-deep/55"
                 />
                 <p className="mt-5 text-body-lg leading-[1.4] text-ink-warm">
-                  Discover a healthier, more vibrant you with Good Life. Explore
-                  our medications today and take the first step towards a
-                  fuller, more rewarding life.
+                  Most care means a queue, a commute and a rushed five minutes.
+                  BetaLyfe gives you a licensed doctor on video, twenty unhurried
+                  minutes, and notes the same day.
                 </p>
                 <a href="#weight-loss" className="btn btn-dark mt-7">
-                  Find your treatment
+                  Join early access
                 </a>
               </div>
             </div>
@@ -75,7 +75,7 @@ export function IntroSection() {
         {/* Quality-care pillars */}
         <div className="pb-16 lg:pb-24">
           <h3 className="max-w-[440px] text-[length:clamp(2rem,1.4rem+1.7vw,2.75rem)] leading-[1.05] font-normal tracking-[-0.025em] text-charcoal-deep">
-            Bringing quality care home, 100% online
+            Built around one doctor and one patient
           </h3>
           <ul className="mt-10 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:mt-14 lg:grid-cols-4">
             {INTRO_FEATURES.map((feature) => {

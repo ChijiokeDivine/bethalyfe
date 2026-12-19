@@ -54,8 +54,9 @@ export function HowItWorks() {
 
           <div className="relative z-10 px-6 pt-10 pb-8 md:px-12 md:pt-14 md:pb-12 lg:pb-3">
             <p className="type-lead max-w-[400px] text-white">
-              Follow a quick, guided process to receive personalized treatment
-              recommendations and receive your medication in just a few days.
+              A simple, honest path from a short symptom form to a video visit
+              and same-day notes. No waiting room, no travel, no mystery bill at
+              the end.
             </p>
             <h2
               id="process-title"
