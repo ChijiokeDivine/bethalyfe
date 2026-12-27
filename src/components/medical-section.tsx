@@ -96,7 +96,7 @@ export function MedicalSection() {
               <p className="text-body-lg leading-[1.35] text-charcoal-deep">
                 General practice, 100% online
               </p>
-              <p className="mt-4 text-body-lg leading-[1.42] text-ink-warm">
+              <p className="mt-4 text-[15px] leading-[1.42] text-ink-warm">
                 A short intake tells your doctor what is wrong before the call.
                 Then twenty unhurried minutes to ask questions, get a clear plan,
                 and leave with same-day notes.
