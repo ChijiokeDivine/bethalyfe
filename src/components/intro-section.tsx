@@ -52,7 +52,7 @@ export function IntroSection() {
                 id="intro-title"
                 className="type-section max-w-[560px] text-charcoal-deep"
               >
-                Care that fits your day, not a waiting room
+                Care that fits your day
               </h2>
               <div className="mt-8 max-w-[470px] lg:mt-12">
                 <div
@@ -73,7 +73,7 @@ export function IntroSection() {
         </div>
 
         {/* Quality-care pillars */}
-        <div className="pb-16 lg:pb-24">
+        <div className="pt-12 pb-28 lg:pt-20 lg:pb-48">
           <h3 className="max-w-[440px] text-[length:clamp(2rem,1.4rem+1.7vw,2.75rem)] leading-[1.05] font-normal tracking-[-0.025em] text-charcoal-deep">
             Built around one doctor and one patient
           </h3>
@@ -93,7 +93,7 @@ export function IntroSection() {
                   <h4 className="type-feature mt-6 text-charcoal-deep">
                     {feature.title}
                   </h4>
-                  <p className="mt-2 max-w-[310px] text-[16px] leading-[1.36] text-ink-warm">
+                  <p className="mt-2 max-w-[310px] text-[14px] leading-[1.36] text-ink-warm">
                     {feature.body}
                   </p>
                 </li>

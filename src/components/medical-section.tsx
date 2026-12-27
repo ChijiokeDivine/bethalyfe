@@ -84,9 +84,9 @@ export function MedicalSection() {
           <div className="relative z-10 lg:col-span-5 lg:pt-2 lg:pl-[103px]">
             <h2
               id="medical-title"
-              className="type-section max-w-[560px] text-charcoal-deep"
+              className="max-w-[560px] text-[length:clamp(2.125rem,1.285rem+3.43vw,4.375rem)] leading-[0.95] font-normal tracking-[-0.02em] text-charcoal-deep"
             >
-              Video care, on your own terms.
+              Video care, your way.
             </h2>
             <div
               aria-hidden="true"

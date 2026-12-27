@@ -6,93 +6,7 @@ import {
   Logo,
 } from "./ui";
 import { NewsletterForm } from "./newsletter-form";
-
-/** Generic verification seal — stand-in for the third-party pharmacy seal */
-function VerifiedSeal() {
-  return (
-    <svg
-      viewBox="0 0 64 72"
-      role="img"
-      aria-label="Doctor licences checked"
-      className="h-[70px] w-[62px] shrink-0"
-    >
-      <path
-        d="M32 3 58 18v30L32 68 6 48V18L32 3Z"
-        fill="var(--color-seal-navy)"
-        stroke="var(--color-seal-sky)"
-        strokeWidth="2.5"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M32 9 53 21v25L32 61 11 46V21L32 9Z"
-        fill="none"
-        stroke="var(--color-seal-sky)"
-        strokeOpacity="0.45"
-        strokeWidth="1"
-      />
-      <text
-        x="32"
-        y="27"
-        textAnchor="middle"
-        fill="white"
-        fontSize="9.5"
-        fontWeight="700"
-        fontFamily="var(--font-sans)"
-      >
-        Licence
-      </text>
-      <text
-        x="32"
-        y="36"
-        textAnchor="middle"
-        fill="var(--color-seal-sky)"
-        fontSize="7"
-        letterSpacing="0.08em"
-        fontFamily="var(--font-mono)"
-      >
-        CHECKED
-      </text>
-      <circle cx="32" cy="48" r="8" fill="var(--color-seal-check)" />
-      <path
-        d="m28.4 48.2 2.5 2.5 4.8-5.2"
-        fill="none"
-        stroke="white"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
-function PrivacyChoicesIcon() {
-  return (
-    <svg viewBox="0 0 28 14" aria-hidden="true" className="h-3.5 w-7">
-      <rect
-        x="0.5"
-        y="0.5"
-        width="27"
-        height="13"
-        rx="6.5"
-        fill="var(--color-privacy-blue)"
-      />
-      <path
-        d="m6.2 7.2 2 2 3.6-4"
-        fill="none"
-        stroke="white"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <path
-        d="m18.6 4.6 4 4.8m0-4.8-4 4.8"
-        stroke="white"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-      />
-    </svg>
-  );
-}
+import { PrivacyChoicesButton } from "./privacy-choices-button";
 
 function FooterColumn({
   heading,
@@ -204,7 +118,7 @@ export function SiteFooter() {
             {/* Newsletter */}
             <div className="mt-14 border-t border-dotted border-white/25 pt-9">
               <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-10">
-                <VerifiedSeal />
+               
                 <NewsletterForm />
               </div>
             </div>
@@ -269,13 +183,9 @@ export function SiteFooter() {
             </a>
           </li>
         </ul>
-        <a
-          href="#faq"
-          className="order-2 inline-flex items-center gap-1.5 text-[13px] font-medium text-charcoal-deep md:order-3"
-        >
-          <PrivacyChoicesIcon />
-          Your privacy choices
-        </a>
+        <div className="order-2 md:order-3">
+          <PrivacyChoicesButton />
+        </div>
       </div>
     </footer>
   );

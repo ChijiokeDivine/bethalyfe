@@ -19,7 +19,7 @@ type ShowcaseProps = {
   accent: "sage" | "clay";
   background: string;
   description: string;
-  products: Product[];
+  products?: Product[];
   subLead: string;
   subAccent: string;
   subCopy: string;
@@ -128,21 +128,25 @@ export function ProductShowcase({
               >
                 {index}
               </p>
-              <p className="type-lead mt-4 md:mt-6">{description}</p>
+              <p className="mt-4 text-[length:clamp(0.9375rem,0.7625rem+0.55vw,1.3125rem)] leading-[1.2] font-normal tracking-[-0.01em] md:mt-6">
+                {description}
+              </p>
             </div>
           </div>
 
-          {/* Slider track — bleeds to the panel edge so the next card peeks in */}
-          <div
-            ref={scrollerRef}
-            id={`${id}-scroller`}
-            role="group"
-            aria-label={`${title} services`}
-            tabIndex={0}
-            onScroll={sync}
-            className="no-scrollbar mt-9 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth scroll-pl-5 px-5 pt-1 pb-1 focus-visible:outline-offset-[-2px] md:mt-[84px] md:scroll-pl-2.5 md:px-2.5"
-          >
-            {products.map((product) => (
+          {products?.length ? (
+            <>
+              {/* Slider track — bleeds to the panel edge so the next card peeks in */}
+              <div
+                ref={scrollerRef}
+                id={`${id}-scroller`}
+                role="group"
+                aria-label={`${title} services`}
+                tabIndex={0}
+                onScroll={sync}
+                className="no-scrollbar mt-9 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth scroll-pl-5 px-5 pt-1 pb-1 focus-visible:outline-offset-[-2px] md:mt-[84px] md:scroll-pl-2.5 md:px-2.5"
+              >
+                {products.map((product) => (
               <article
                 key={product.name}
                 data-card
@@ -204,77 +208,49 @@ export function ProductShowcase({
                   What this visit includes
                   <span className="sr-only"> for {product.name}</span>
                 </button>
-              </article>
-            ))}
-          </div>
+                </article>
+                ))}
+              </div>
 
-          {/* Slider controls */}
-          <div className="mt-7 flex items-center justify-center gap-0.5">
-            <button
-              type="button"
-              aria-label="Previous services"
-              aria-controls={`${id}-scroller`}
-              onClick={() => scrollByCard(-1)}
-              disabled={!canPrev}
-              className={cn(
-                "flex size-12 items-center justify-center rounded-[3px] transition-[background-color,color,scale] duration-150 ease-standard active:scale-[0.96] disabled:pointer-events-none disabled:opacity-45",
-                tone === "dark"
-                  ? "bg-white/20 text-white backdrop-blur-sm hover:bg-white/35"
-                  : "bg-charcoal/75 text-white backdrop-blur-sm hover:bg-charcoal",
-              )}
-            >
-              <ArrowLeft aria-hidden="true" className="size-4" strokeWidth={1.6} />
-            </button>
-            <button
-              type="button"
-              aria-label="Next services"
-              aria-controls={`${id}-scroller`}
-              onClick={() => scrollByCard(1)}
-              disabled={!canNext}
-              className={cn(
-                "flex size-12 items-center justify-center rounded-[3px] transition-[background-color,color,scale] duration-150 ease-standard active:scale-[0.96] disabled:pointer-events-none",
-                "bg-white text-charcoal-deep hover:bg-cream-2",
-                tone === "light" && "bg-cream text-charcoal-deep hover:bg-white",
-                !canNext && "opacity-55",
-              )}
-            >
-              <ArrowRight aria-hidden="true" className="size-4" strokeWidth={1.6} />
-            </button>
-          </div>
+              {/* Slider controls */}
+              <div className="mt-7 flex items-center justify-center gap-0.5">
+                <button
+                  type="button"
+                  aria-label="Previous services"
+                  aria-controls={`${id}-scroller`}
+                  onClick={() => scrollByCard(-1)}
+                  disabled={!canPrev}
+                  className={cn(
+                    "flex size-12 items-center justify-center rounded-[3px] transition-[background-color,color,scale] duration-150 ease-standard active:scale-[0.96] disabled:pointer-events-none disabled:opacity-45",
+                    tone === "dark"
+                      ? "bg-white/20 text-white backdrop-blur-sm hover:bg-white/35"
+                      : "bg-charcoal/75 text-white backdrop-blur-sm hover:bg-charcoal",
+                  )}
+                >
+                  <ArrowLeft aria-hidden="true" className="size-4" strokeWidth={1.6} />
+                </button>
+                <button
+                  type="button"
+                  aria-label="Next services"
+                  aria-controls={`${id}-scroller`}
+                  onClick={() => scrollByCard(1)}
+                  disabled={!canNext}
+                  className={cn(
+                    "flex size-12 items-center justify-center rounded-[3px] transition-[background-color,color,scale] duration-150 ease-standard active:scale-[0.96] disabled:pointer-events-none",
+                    "bg-white text-charcoal-deep hover:bg-cream-2",
+                    tone === "light" && "bg-cream text-charcoal-deep hover:bg-white",
+                    !canNext && "opacity-55",
+                  )}
+                >
+                  <ArrowRight aria-hidden="true" className="size-4" strokeWidth={1.6} />
+                </button>
+              </div>
+            </>
+          ) : null}
         </div>
       </div>
 
-      {/* Editorial follow-up */}
-      <div className="shell grid gap-8 pt-10 pb-20 lg:grid-cols-12 lg:gap-x-6 lg:pt-10 lg:pb-28">
-        <h3 className="type-sub lg:col-span-6">
-          <span className="block text-charcoal-deep">{subLead}</span>
-          <span
-            className={cn(
-              "block",
-              accent === "sage" ? "text-sage" : "text-clay-bright",
-            )}
-          >
-            {subAccent}
-          </span>
-        </h3>
-        <div className="lg:col-span-5 lg:col-start-7">
-          <p className="max-w-[376px] text-body-lg leading-[1.38] text-ink-warm">
-            {subCopy}
-          </p>
-          <a
-            href={`#${id}-scroller`}
-            className="group mt-9 flex max-w-[345px] items-center gap-2 border-b border-dotted border-charcoal-deep/50 pb-3 text-[16px] leading-none font-medium text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
-          >
-            <ArrowIcon className="size-3.5 transition-transform duration-150 ease-out group-hover:translate-x-0.5" />
-            {exploreLabel}
-          </a>
-          <div>
-            <a href="#footer" className="btn btn-dark mt-5">
-              Join early access
-            </a>
-          </div>
-        </div>
-      </div>
+ 
 
       {/* Safety information dialog */}
       <Dialog

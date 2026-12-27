@@ -5,13 +5,9 @@ import { ProductShowcase } from "@/components/product-showcase";
 import { Testimonials } from "@/components/testimonials";
 import { MedicalSection } from "@/components/medical-section";
 import { HowItWorks } from "@/components/how-it-works";
-import { HealthGuide } from "@/components/health-guide";
 import { Faq } from "@/components/faq";
 import { SiteFooter } from "@/components/site-footer";
-import {
-  DAILY_WELLNESS_PRODUCTS,
-  WEIGHT_LOSS_PRODUCTS,
-} from "@/lib/content";
+import { WEIGHT_LOSS_PRODUCTS } from "@/lib/content";
 
 export default function Home() {
   return (
@@ -44,25 +40,12 @@ export default function Home() {
           exploreLabel="Explore GP services"
         />
 
-        <ProductShowcase
-          id="daily-wellness"
-          index="02"
-          title="Everyday Care"
-          tone="light"
-          accent="clay"
-          background="/images/wellness-bg.webp"
-          description="Children, minds, sexual health, skin and long-term conditions. Each service gets its own doctor, price and twenty-minute standard."
-          products={DAILY_WELLNESS_PRODUCTS}
-          subLead="Care beyond"
-          subAccent="the GP visit"
-          subCopy="Everyday care extends the same model beyond general practice: clear prices, booked time, and a doctor who follows the thread from one visit to the next."
-          exploreLabel="Explore everyday care"
-        />
+      
 
         <Testimonials />
         <MedicalSection />
         <HowItWorks />
-        <HealthGuide />
+       
         <Faq />
       </main>
 

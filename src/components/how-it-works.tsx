@@ -53,11 +53,7 @@ export function HowItWorks() {
           <div aria-hidden="true" className="hiw-scrim absolute inset-0" />
 
           <div className="relative z-10 px-6 pt-10 pb-8 md:px-12 md:pt-14 md:pb-12 lg:pb-3">
-            <p className="type-lead max-w-[400px] text-white">
-              A simple, honest path from a short symptom form to a video visit
-              and same-day notes. No waiting room, no travel, no mystery bill at
-              the end.
-            </p>
+            
             <h2
               id="process-title"
               className="type-mega mt-14 text-white md:mt-[108px]"

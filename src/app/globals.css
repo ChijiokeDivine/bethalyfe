@@ -764,7 +764,7 @@
 }
 
 /* -------------------------------------------------------------------------- */
-/* Hero — the one authored entrance moment (text + feature card, ≤ 800ms)      */
+/* Hero — the one authored entrance moment (text, ≤ 800ms)                     */
 /* -------------------------------------------------------------------------- */
 
 @media (prefers-reduced-motion: no-preference) {
@@ -774,9 +774,6 @@
   }
   .hero-media {
     animation: hero-settle 2400ms var(--ease-out) both;
-  }
-  .hero-card-enter {
-    animation: hero-card 600ms var(--ease-out-expo) 420ms both;
   }
 }
 
@@ -800,17 +797,6 @@
     transform: scale(1);
   }
 }
-@keyframes hero-card {
-  from {
-    opacity: 0;
-    transform: translateY(16px) scale(0.97);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
 /* -------------------------------------------------------------------------- */
 /* Glass — only for chrome floating over content (sticky nav, toolbars)        */
 /* -------------------------------------------------------------------------- */

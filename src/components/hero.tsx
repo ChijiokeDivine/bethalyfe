@@ -8,8 +8,7 @@ import {
   useSyncExternalStore,
   type CSSProperties,
 } from "react";
-import Image from "next/image";
-import { Pause, Play, X } from "lucide-react";
+import { Pause, Play } from "lucide-react";
 import { ArrowIcon } from "./ui";
 
 const MOTION_QUERY = "(prefers-reduced-motion: reduce)";
@@ -28,7 +27,6 @@ export function Hero() {
   /** Tracks whether playback should resume when the hero scrolls back into view */
   const wantsPlayRef = useRef(true);
   const [isPlaying, setIsPlaying] = useState(false);
-  const [cardVisible, setCardVisible] = useState(true);
   const reduceMotion = useSyncExternalStore(
     subscribeReducedMotion,
     getReducedMotion,
@@ -138,61 +136,6 @@ export function Hero() {
         )}
       </button>
 
-      {/* Featured treatment card */}
-      {cardVisible ? (
-        <aside
-          aria-label="Featured service"
-          className="hero-card-enter absolute bottom-6 left-4 z-20 hidden w-[510px] overflow-hidden rounded-[10px] bg-cream text-charcoal-deep shadow-lg md:block"
-        >
-          <div className="grid grid-cols-[182px_1fr]">
-            <div className="relative min-h-[160px] overflow-hidden bg-cream">
-              <span className="absolute top-2.5 left-2.5 z-10 rounded-full bg-cream px-3 py-1 text-[12px] leading-4 font-medium text-charcoal-deep shadow-sm ring-1 ring-charcoal/10">
-                Start here
-              </span>
-              <Image
-                src="/images/hero-feature-product.webp"
-                alt="Compounded Tirzepatide injection vial"
-                fill
-                sizes="182px"
-                className="object-cover mix-blend-multiply"
-              />
-            </div>
-            <div className="flex flex-col py-5 pr-8 pl-3">
-              <p className="type-eyebrow text-sage">General Practice</p>
-              <p className="mt-1.5 text-[20.5px] leading-[1.15] font-normal tracking-[-0.014em] whitespace-nowrap">
-                Video GP consultation
-              </p>
-              <div
-                className="mt-4 border-t border-dotted border-charcoal/30"
-                aria-hidden="true"
-              />
-              <div className="mt-3 flex items-center gap-2">
-                <a
-                  href="#weight-loss"
-                  className="group inline-flex h-11 flex-1 items-center justify-center gap-1.5 text-[15px] font-medium text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
-                >
-                  <ArrowIcon className="size-3.5 transition-transform duration-150 ease-out group-hover:translate-x-0.5" />
-                  See services
-                </a>
-                <a
-                  href="#weight-loss"
-                  className="btn btn-sage h-11 min-w-[132px] px-5"
-                >
-                  Join beta list
-                </a>
-              </div>
-            </div>
-          </div>
-          <button
-            type="button"
-            aria-label="Dismiss featured service"
-            onClick={() => setCardVisible(false)}
-            className="absolute top-2 right-2 flex size-8 items-center justify-center rounded-full text-charcoal-deep/65 transition-colors duration-150 ease-standard hover:bg-charcoal/10 hover:text-charcoal-deep"
-          >
-            <X aria-hidden="true" className="size-4" strokeWidth={1.6} />
-          </button>
-        </aside>
-      ) : null}
     </section>
   );
 }

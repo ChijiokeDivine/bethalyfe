@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 import { FAQS } from "@/lib/content";
 import { cn } from "@/lib/utils";
@@ -11,33 +10,17 @@ export function Faq() {
 
   return (
     <section id="faq" aria-labelledby="faq-title" className="bg-cream">
-      <div className="shell pt-8 pb-10 lg:pt-12 lg:pb-6">
+      <div className="shell flex min-h-[560px] flex-col justify-center pt-16 pb-20 lg:min-h-[680px] lg:pt-24 lg:pb-28">
         <h2
           id="faq-title"
-          className="type-sub max-w-[440px] text-charcoal-deep lg:ml-[104px]"
+          className="type-sub mx-auto max-w-[440px] text-center text-charcoal-deep"
         >
           Questions, answered plainly
         </h2>
 
-        <div className="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-12 lg:gap-x-6">
-          {/* Supporting copy + pills image */}
-          <div className="lg:col-span-3 lg:col-start-3">
-            <p className="max-w-[310px] text-[20px] leading-[1.3] font-normal tracking-[-0.01em] text-charcoal-deep">
-              Straight answers about video visits, prescriptions, records,
-              pricing and what we cannot treat.
-            </p>
-            <Image
-              src="/images/faq-pills.avif"
-              alt="Green Good Life tablets floating on a cream background"
-              width={500}
-              height={478}
-              sizes="(min-width: 1024px) 400px, 320px"
-              className="mx-auto mt-8 h-auto w-full max-w-[400px] object-contain lg:mt-12 lg:mr-auto lg:ml-[-64px]"
-            />
-          </div>
-
+        <div className="mx-auto mt-10 w-full max-w-[560px] lg:mt-14">
           {/* Accordion */}
-          <div className="lg:col-span-4 lg:col-start-7">
+          <div>
             <div className="border-t border-dotted border-charcoal-deep/40">
               {FAQS.map((item, index) => {
                 const isOpen = open === index;
@@ -55,7 +38,7 @@ export function Faq() {
                         aria-expanded={isOpen}
                         aria-controls={panelId}
                         onClick={() => setOpen(isOpen ? null : index)}
-                        className="flex min-h-[58px] w-full items-center justify-between gap-6 py-4 text-left text-[16px] leading-[1.3] font-medium text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
+                        className="flex min-h-[64px] w-full items-center justify-between gap-6 py-5 text-left text-[16px] leading-[1.3] font-medium text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
                       >
                         {item.q}
                         <ChevronDown
@@ -73,7 +56,7 @@ export function Faq() {
                         id={panelId}
                         role="region"
                         aria-labelledby={triggerId}
-                        className="max-w-[470px] pr-6 pb-5 text-[15.5px] leading-[1.55] text-ink-warm duration-200 ease-out animate-in fade-in-0 slide-in-from-top-1"
+                        className="max-w-[470px] pr-6 pb-6 text-[15.5px] leading-[1.55] text-ink-warm duration-200 ease-out animate-in fade-in-0 slide-in-from-top-1"
                       >
                         {item.a}
                       </div>
