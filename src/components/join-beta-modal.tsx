@@ -50,28 +50,27 @@ export function JoinBetaModal() {
       open={open}
       onClose={close}
       labelledBy="join-dialog-title"
-      className="w-[min(460px,calc(100vw-32px))]"
+      className="w-[min(600px,calc(100vw-32px))]"
     >
-      <div className="relative rounded-[10px] bg-cream p-6 text-charcoal-deep shadow-xl md:p-9">
+      <div className="relative rounded-[10px] bg-cream p-7 text-charcoal-deep shadow-xl sm:p-10 md:p-12">
         <button
           type="button"
           aria-label="Close dialog"
           onClick={close}
-          className="absolute top-3 right-3 flex size-10 items-center justify-center rounded-full text-charcoal-deep/65 transition-colors duration-150 ease-standard hover:bg-cream-2 hover:text-charcoal-deep"
+          className="absolute top-4 right-4 flex size-10 items-center justify-center rounded-full text-charcoal-deep/65 transition-colors duration-150 ease-standard hover:bg-cream-2 hover:text-charcoal-deep"
         >
           <X aria-hidden="true" className="size-5" strokeWidth={1.6} />
         </button>
 
         {done ? (
-          <div role="status" aria-live="polite" className="py-4">
-            <p className="type-eyebrow text-sage">Early access</p>
+          <div role="status" aria-live="polite" className="py-6">
             <h2
               id="join-dialog-title"
-              className="mt-3 text-[clamp(1.75rem,1.3rem+1.3vw,2.25rem)] leading-[1.05] font-normal tracking-[-0.02em] text-charcoal-deep"
+              className="pr-10 text-[clamp(2rem,1.5rem+1.6vw,2.75rem)] leading-[1.05] font-normal tracking-[-0.02em] text-charcoal-deep"
             >
               You&rsquo;re on the list.
             </h2>
-            <p className="mt-4 text-[15px] leading-[1.5] text-ink-warm">
+            <p className="mt-4 text-[16px] leading-[1.5] text-ink-warm">
               We&rsquo;ll email you when the next slots open.
             </p>
             <button type="button" onClick={close} className="btn btn-dark mt-8">
@@ -80,18 +79,17 @@ export function JoinBetaModal() {
           </div>
         ) : (
           <>
-            <p className="type-eyebrow text-sage">Early access</p>
             <h2
               id="join-dialog-title"
-              className="mt-3 text-[clamp(1.75rem,1.3rem+1.3vw,2.25rem)] leading-[1.05] font-normal tracking-[-0.02em] text-charcoal-deep"
+              className="pr-10 text-[clamp(2rem,1.5rem+1.6vw,2.75rem)] leading-[1.05] font-normal tracking-[-0.02em] text-charcoal-deep"
             >
               Join the beta list
             </h2>
-            <p className="mt-3 max-w-[320px] text-[15px] leading-[1.5] text-ink-warm">
+            <p className="mt-4 max-w-[380px] text-[16px] leading-[1.5] text-ink-warm">
               Be first in line when booking opens. One email, no noise.
             </p>
 
-            <form onSubmit={onSubmit} className="mt-7">
+            <form onSubmit={onSubmit} className="mt-8">
               <label
                 htmlFor="join-email"
                 className="font-mono text-[10px] tracking-[0.09em] text-ink-muted uppercase"
@@ -106,17 +104,14 @@ export function JoinBetaModal() {
                 autoFocus
                 autoComplete="email"
                 placeholder="you@example.com"
-                className="mt-2 h-12 w-full rounded-[3px] border border-charcoal/20 bg-cream-2 px-4 text-[15px] text-charcoal-deep outline-none transition-colors duration-150 placeholder:text-ink-muted/70 focus:border-sage"
+                className="mt-2 h-[52px] w-full rounded-[3px] border border-charcoal/20 bg-cream-2 px-4 text-[16px] text-charcoal-deep outline-none transition-colors duration-150 placeholder:text-ink-muted/70 focus:border-sage"
               />
-              <button
-                type="submit"
-                className="btn btn-sage mt-4 h-12 w-full"
-              >
+              <button type="submit" className="btn btn-sage mt-4 h-[52px] w-full">
                 Join beta list
               </button>
             </form>
 
-            <p className="mt-4 text-[12.5px] leading-[1.5] text-ink-muted">
+            <p className="mt-4 text-[13px] leading-[1.5] text-ink-muted">
               No spam, unsubscribe anytime. Read our{" "}
               <a
                 href="/privacy"

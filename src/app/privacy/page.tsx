@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
-import { SiteHeader } from "@/components/site-header";
-import { SiteFooter } from "@/components/site-footer";
+import { LegalPage, type LegalSection } from "@/components/legal-page";
 
 export const metadata: Metadata = {
   title: "Privacy notice — BetaLyfe",
@@ -9,7 +7,7 @@ export const metadata: Metadata = {
     "How BetaLyfe collects, uses and protects your information when you use the site or book a video visit.",
 };
 
-const SECTIONS: { index: string; heading: string; body: ReactNode[] }[] = [
+const SECTIONS: LegalSection[] = [
   {
     index: "01",
     heading: "What we collect",
@@ -66,63 +64,11 @@ const SECTIONS: { index: string; heading: string; body: ReactNode[] }[] = [
 
 export default function PrivacyPage() {
   return (
-    <div id="top" className="bg-cream text-charcoal-deep">
-      <SiteHeader linkPrefix="/" />
-
-      <main className="flex-1">
-        <section
-          aria-labelledby="privacy-title"
-          className="shell pt-32 pb-20 md:pt-44 md:pb-28"
-        >
-          <div className="grid gap-12 lg:grid-cols-12 lg:gap-x-6">
-            <div className="lg:col-span-5">
-              <p className="type-eyebrow text-sage">Legal</p>
-              <h1
-                id="privacy-title"
-                className="type-section mt-4 text-charcoal-deep"
-              >
-                Privacy notice
-              </h1>
-              <p className="mt-7 max-w-[380px] text-[16px] leading-[1.55] text-ink-warm">
-                BetaLyfe Health Ltd runs a video-first telehealth clinic. This
-                notice explains what we collect when you use the site or book a
-                visit, why we hold it, and the choices you have.
-              </p>
-              <p className="mt-6 border-t border-dotted border-charcoal-deep/40 pt-5 font-mono text-[10.5px] tracking-[0.08em] text-ink-muted uppercase">
-                Last updated · December 2026
-              </p>
-            </div>
-
-            <ul className="border-t border-dotted border-charcoal-deep/40 lg:col-span-6 lg:col-start-7">
-              {SECTIONS.map((section) => (
-                <li
-                  key={section.index}
-                  className="grid gap-3 border-b border-dotted border-charcoal-deep/40 py-8 sm:grid-cols-[56px_1fr] sm:gap-6"
-                >
-                  <span className="font-mono text-[11px] leading-[1.9] tracking-[0.09em] text-sage uppercase">
-                    {section.index}
-                  </span>
-                  <div>
-                    <h2 className="text-[22px] leading-[1.15] font-normal tracking-[-0.014em] text-charcoal-deep">
-                      {section.heading}
-                    </h2>
-                    {section.body.map((paragraph, index) => (
-                      <p
-                        key={index}
-                        className="mt-3 max-w-[520px] text-[15px] leading-[1.6] text-ink-warm"
-                      >
-                        {paragraph}
-                      </p>
-                    ))}
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      </main>
-
-      <SiteFooter linkPrefix="/" />
-    </div>
+    <LegalPage
+      title="Privacy notice"
+      intro="BetaLyfe Health Ltd runs a video-first telehealth clinic. This notice explains what we collect when you use the site or book a visit, why we hold it, and the choices you have."
+      updated="December 2026"
+      sections={SECTIONS}
+    />
   );
 }

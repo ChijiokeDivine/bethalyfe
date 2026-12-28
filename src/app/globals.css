@@ -642,6 +642,7 @@
 
   /* Author and testimonial dialogs (native <dialog> = built-in focus trap) */
   dialog.modal {
+    margin: auto;
     padding: 0;
     border: none;
     background: transparent;
