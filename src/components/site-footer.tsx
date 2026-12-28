@@ -11,9 +11,11 @@ import { PrivacyChoicesButton } from "./privacy-choices-button";
 function FooterColumn({
   heading,
   links,
+  linkPrefix = "",
 }: {
   heading: string;
   links: { label: string; href: string }[];
+  linkPrefix?: string;
 }) {
   return (
     <div className="border-t border-dotted border-white/25 pt-7">
@@ -24,7 +26,7 @@ function FooterColumn({
         {links.map((link) => (
           <li key={link.label}>
             <a
-              href={link.href}
+              href={`${linkPrefix}${link.href}`}
               className="inline-flex items-baseline text-[16.5px] leading-[1.22] tracking-[-0.008em] text-white transition-colors duration-150 ease-standard hover:text-sage-soft"
             >
               {link.label}
@@ -36,7 +38,7 @@ function FooterColumn({
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ linkPrefix = "" }: { linkPrefix?: string }) {
   const [categories, popular, resources] = FOOTER_LINKS;
 
   return (
@@ -53,14 +55,14 @@ export function SiteFooter() {
             <Logo className="text-[27px] text-white" />
             <div className="flex items-center gap-2 md:absolute md:right-0">
               <a
-                href="#top"
+                href={`${linkPrefix}#top`}
                 aria-label="BetaLyfe on Instagram"
                 className="flex size-10 items-center justify-center rounded-full bg-charcoal-deep text-white transition-colors duration-150 ease-standard hover:bg-scrim"
               >
                 <InstagramIcon />
               </a>
               <a
-                href="#top"
+                href={`${linkPrefix}#top`}
                 aria-label="BetaLyfe on Facebook"
                 className="flex size-10 items-center justify-center rounded-full bg-charcoal-deep text-white transition-colors duration-150 ease-standard hover:bg-scrim"
               >
@@ -81,10 +83,10 @@ export function SiteFooter() {
         <div className="mt-12 grid gap-10 px-5 pb-16 md:px-10 lg:mt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,360px)] lg:gap-x-8 lg:pb-20 lg:pl-12 lg:pr-2 xl:grid-cols-[minmax(0,1fr)_456px] xl:gap-x-12 xl:pl-[clamp(3.5rem,8.89vw,128px)]">
           <div className="min-w-0">
             <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3">
-              <FooterColumn {...categories} />
-              <FooterColumn {...popular} />
+              <FooterColumn {...categories} linkPrefix={linkPrefix} />
+              <FooterColumn {...popular} linkPrefix={linkPrefix} />
               <div className="col-span-2 sm:col-span-1">
-                <FooterColumn {...resources} />
+                <FooterColumn {...resources} linkPrefix={linkPrefix} />
               </div>
             </div>
 
@@ -131,7 +133,8 @@ export function SiteFooter() {
                 Ready when you are
               </p>
               <a
-                href="#weight-loss"
+                href={`${linkPrefix}#footer`}
+                data-join-modal
                 className="mt-auto block rounded-[2px] focus-visible:outline-offset-4"
               >
                 <span className="block text-[length:clamp(1.6rem,0.5rem+2.35vw,2.7rem)] leading-[0.95] font-normal tracking-[-0.03em] whitespace-nowrap text-white">
@@ -141,7 +144,8 @@ export function SiteFooter() {
             </div>
             <div className="mt-4 flex lg:justify-end">
               <a
-                href="#top"
+                href={`${linkPrefix}#footer`}
+                data-join-modal
                 className="btn btn-white w-full justify-center gap-2.5 px-6 sm:w-[228px]"
               >
                 <ArrowIcon />
@@ -160,7 +164,7 @@ export function SiteFooter() {
         <ul className="order-3 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 md:order-2">
           <li>
             <a
-              href="#faq"
+              href="/privacy"
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
               Privacy notice
@@ -168,7 +172,7 @@ export function SiteFooter() {
           </li>
           <li>
             <a
-              href="#faq"
+              href={`${linkPrefix}#faq`}
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
               Terms of service
@@ -176,7 +180,7 @@ export function SiteFooter() {
           </li>
           <li>
             <a
-              href="#faq"
+              href={`${linkPrefix}#faq`}
               className="underline decoration-ink-warm/60 underline-offset-2 transition-colors duration-150 ease-standard hover:text-charcoal-deep"
             >
               Consent &amp; terms

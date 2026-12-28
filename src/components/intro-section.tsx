@@ -64,7 +64,7 @@ export function IntroSection() {
                   BetaLyfe gives you a licensed doctor on video, twenty unhurried
                   minutes, and notes the same day.
                 </p>
-                <a href="#weight-loss" className="btn btn-dark mt-7">
+                <a href="#footer" data-join-modal className="btn btn-dark mt-7">
                   Join early access
                 </a>
               </div>

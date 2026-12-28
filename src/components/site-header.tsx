@@ -13,9 +13,11 @@ import { ArrowIcon, Dialog, Logo, Rx } from "./ui";
 function MegaPanel({
   category,
   onNavigate,
+  linkPrefix = "",
 }: {
   category: NavCategory;
   onNavigate: () => void;
+  linkPrefix?: string;
 }) {
   return (
     <div
@@ -31,7 +33,7 @@ function MegaPanel({
             {category.blurb}
           </p>
           <a
-            href={category.href}
+            href={`${linkPrefix}${category.href}`}
             onClick={onNavigate}
             className="btn btn-dark mt-6"
           >
@@ -43,7 +45,7 @@ function MegaPanel({
           {category.links.map((link) => (
             <li key={link.name}>
               <a
-                href={category.href}
+                href={`${linkPrefix}${category.href}`}
                 onClick={onNavigate}
                 className="group flex min-h-11 items-center justify-between gap-3 border-b border-hairline-warm text-[16px] leading-tight text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
               >
@@ -65,7 +67,7 @@ function MegaPanel({
 /* Header — floating glass bar (904 × 54, 13px from the top, centred)          */
 /* -------------------------------------------------------------------------- */
 
-export function SiteHeader() {
+export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   /** True while the open mega menu was opened purely by hovering its trigger */
@@ -111,7 +113,7 @@ export function SiteHeader() {
 
         <div className="relative flex h-full items-center justify-between pl-4 sm:pl-6">
           <a
-            href="#top"
+            href={`${linkPrefix}#top`}
             aria-label="BetaLyfe — back to top"
             onClick={closeMenu}
             className="shrink-0 rounded-[2px] text-white"
@@ -168,7 +170,8 @@ export function SiteHeader() {
 
           <div className="flex h-full shrink-0 items-center">
             <a
-              href="#footer"
+              href={`${linkPrefix}#footer`}
+              data-join-modal
               className="mr-[1.5px] hidden h-[51px] items-center justify-center gap-2 rounded-[2px] bg-charcoal-deep px-6 text-[16px] leading-none font-medium text-white transition-colors duration-150 ease-standard hover:bg-scrim sm:inline-flex"
             >
               <User aria-hidden="true" className="size-3.5" strokeWidth={1.6} />
@@ -190,7 +193,12 @@ export function SiteHeader() {
         {openMenu ? (
           <div className="absolute top-full left-1/2 hidden w-[min(945px,calc(100vw-32px))] -translate-x-1/2 pt-[26px] lg:block">
             {NAV_CATEGORIES.filter((c) => c.id === openMenu).map((c) => (
-              <MegaPanel key={c.id} category={c} onNavigate={closeMenu} />
+              <MegaPanel
+                key={c.id}
+                category={c}
+                onNavigate={closeMenu}
+                linkPrefix={linkPrefix}
+              />
             ))}
           </div>
         ) : null}
@@ -226,7 +234,7 @@ export function SiteHeader() {
               {NAV_CATEGORIES.map((category) => (
                 <li key={category.id}>
                   <a
-                    href={category.href}
+                    href={`${linkPrefix}${category.href}`}
                     onClick={closeMobile}
                     className="flex min-h-14 items-center justify-between border-b border-hairline-warm py-3 text-[28px] leading-none tracking-[-0.02em] text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
                   >
@@ -240,7 +248,8 @@ export function SiteHeader() {
 
           <div className="mt-auto grid gap-3 pt-10">
             <a
-              href="#weight-loss"
+              href={`${linkPrefix}#footer`}
+              data-join-modal
               onClick={closeMobile}
               className="btn btn-dark w-full"
             >
@@ -248,7 +257,8 @@ export function SiteHeader() {
               <ArrowIcon />
             </a>
             <a
-              href="#footer"
+              href={`${linkPrefix}#footer`}
+              data-join-modal
               onClick={closeMobile}
               className="btn btn-quiet w-full"
             >

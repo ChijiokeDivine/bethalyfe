@@ -101,7 +101,7 @@ export function MedicalSection() {
                 Then twenty unhurried minutes to ask questions, get a clear plan,
                 and leave with same-day notes.
               </p>
-              <a href="#weight-loss" className="btn btn-dark mt-9">
+              <a href="#footer" data-join-modal className="btn btn-dark mt-9">
                 <ArrowIcon />
                 Join early access
               </a>

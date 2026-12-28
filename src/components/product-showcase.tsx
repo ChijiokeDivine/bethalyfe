@@ -182,6 +182,7 @@ export function ProductShowcase({
                     <div className="grid grid-cols-2 gap-2">
                       <a
                         href="#footer"
+                        data-join-modal
                         className={cn("btn h-11 px-2 text-[15px]", accentButton(accent))}
                       >
                         Join beta list

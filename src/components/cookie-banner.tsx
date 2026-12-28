@@ -98,7 +98,7 @@ export function CookieBanner() {
           </button>
         </div>
         <a
-          href="#faq"
+          href="/privacy"
           className="group mt-3 inline-flex items-center gap-1.5 self-start text-[13.5px] font-medium text-charcoal-deep transition-colors duration-150 ease-standard hover:text-sage"
         >
           <ArrowIcon className="size-3.5 transition-transform duration-150 ease-out group-hover:translate-x-0.5" />

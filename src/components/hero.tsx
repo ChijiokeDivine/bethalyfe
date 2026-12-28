@@ -112,7 +112,8 @@ export function Hero() {
           <br className="hidden sm:block" /> No waiting room.
         </h1>
         <a
-          href="#weight-loss"
+          href="#footer"
+          data-join-modal
           className="btn btn-dark hero-enter mt-5 h-[45px] ring-1 ring-white/20"
           style={{ "--enter-delay": "120ms" } as CSSProperties}
         >
