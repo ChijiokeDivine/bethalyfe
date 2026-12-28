@@ -45,7 +45,6 @@ function Tile({
   onOpen: (t: Testimonial) => void;
   tabIndex?: number;
 }) {
-  const isLarge = testimonial.size === "lg";
   return (
     <button
       type="button"
@@ -55,10 +54,7 @@ function Tile({
       aria-haspopup="dialog"
       aria-label={`Play video for ${testimonial.name}, ${testimonial.location}`}
       className={cn(
-        "group relative block shrink-0 overflow-hidden rounded-[10px] bg-cream-2 text-left shadow-[0_2px_14px_rgb(18_14_9/0.08)]",
-        isLarge
-          ? "aspect-[338/508] w-[260px] sm:w-[310px] lg:w-[350px]"
-          : "aspect-[221/332] w-[190px] sm:w-[225px] lg:w-[255px]",
+        "group relative block h-[391px] w-[260px] shrink-0 overflow-hidden rounded-[10px] bg-cream-2 text-left shadow-[0_2px_14px_rgb(18_14_9/0.08)] sm:h-[466px] sm:w-[310px] lg:h-[526px] lg:w-[350px]",
       )}
     >
       <Image

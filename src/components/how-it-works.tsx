@@ -23,11 +23,11 @@ function StepCard({
         <span className="font-mono text-[11px] leading-none tracking-[0.06em] text-white/80">
           [{step.index}]
         </span>
-        <h3 className="max-w-[200px] text-[25px] leading-[1.04] font-normal tracking-[-0.015em] text-white">
+        <h3 className="max-w-[200px] text-[21px] leading-[1.04] font-normal tracking-[-0.015em] text-white md:text-[25px]">
           {step.title}
         </h3>
       </div>
-      <p className="text-[15.5px] leading-[1.4] text-white/95 md:self-end md:text-[16px]">
+      <p className="text-[11.5px] leading-[1.4] text-white/95 md:self-end md:text-[16px]">
         {step.body}
       </p>
     </div>
@@ -44,7 +44,7 @@ export function HowItWorks() {
       <div className="mx-4">
         <div className="on-dark relative overflow-hidden rounded-[10px] text-white">
           <Image
-            src="/images/hiw-bg.avif"
+            src="/images/pexels-artempodrez-4492217.jpg"
             alt=""
             fill
             sizes="(min-width: 1440px) 1408px, 100vw"

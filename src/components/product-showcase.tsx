@@ -108,7 +108,7 @@ export function ProductShowcase({
           )}
         />
 
-        <div className="relative z-10 pt-11 pb-10 md:pt-[52px] md:pb-12">
+        <div className="relative z-10 pt-24 pb-16 md:pt-36 md:pb-24">
           <div className="px-6 md:px-14">
             <h2
               id={`${id}-title`}
@@ -128,7 +128,7 @@ export function ProductShowcase({
               >
                 {index}
               </p>
-              <p className="mt-4 text-[length:clamp(0.9375rem,0.7625rem+0.55vw,1.3125rem)] leading-[1.2] font-normal tracking-[-0.01em] md:mt-6">
+              <p className="mt-4 text-[length:clamp(0.75rem,0.575rem+0.55vw,1.125rem)] leading-[1.2] font-normal tracking-[-0.01em] md:mt-6">
                 {description}
               </p>
             </div>
