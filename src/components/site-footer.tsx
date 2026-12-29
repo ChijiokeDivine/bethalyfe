@@ -87,21 +87,7 @@ export function SiteFooter({ linkPrefix = "" }: { linkPrefix?: string }) {
               </div>
             </div>
 
-            {/* CTA card */}
-            <div className="lg:col-span-4">
-              <div className="relative flex h-[240px] flex-col overflow-hidden rounded-[10px] bg-sage px-5 pt-7 pb-7 sm:px-6">
-                <p className="type-eyebrow text-white/90">Ready when you are</p>
-                <a
-                  href={`${linkPrefix}#footer`}
-                  data-join-modal
-                  className="mt-auto block rounded-[2px] focus-visible:outline-offset-4"
-                >
-                  <span className="block text-[length:clamp(1.6rem,0.5rem+2.35vw,2.7rem)] leading-[0.95] font-normal tracking-[-0.03em] whitespace-nowrap text-white">
-                    Join early access
-                  </span>
-                </a>
-              </div>
-            </div>
+        
           </div>
         </div>
       </div>
