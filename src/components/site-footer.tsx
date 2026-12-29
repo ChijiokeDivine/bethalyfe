@@ -83,7 +83,7 @@ export function SiteFooter({ linkPrefix = "" }: { linkPrefix?: string }) {
                 </div>
               </div>
               <div className="mt-10 border-t border-dotted border-white/25 pt-8">
-                <NewsletterForm />
+               
               </div>
             </div>
 
