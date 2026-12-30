@@ -168,15 +168,6 @@ export function ProductShowcase({
                     </p>
                   </div>
 
-                  <div className="relative mx-auto aspect-[287/196] w-full max-w-[287px]">
-                    <Image
-                      src={product.image}
-                      alt={product.alt}
-                      fill
-                      sizes="287px"
-                      className="object-contain mix-blend-multiply"
-                    />
-                  </div>
 
                   <div className="mt-3 border-t border-dotted border-charcoal/35 pt-3">
                     <div className="grid grid-cols-2 gap-2">

@@ -1,8 +1,11 @@
 "use client";
 
 import { useCallback, useState } from "react";
+import Image from "next/image";
 import { Menu, User, X } from "lucide-react";
-import { Dialog, Logo } from "./ui";
+import { Dialog } from "./ui";
+
+const LOGO_SRC = "/images/logo.png";
 
 /** Real in-page sections — no dead routes or fake service pages. */
 const NAV_LINKS = [
@@ -34,7 +37,14 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
             aria-label="BetaLyfe — back to top"
             className="shrink-0 rounded-[2px] text-white"
           >
-            <Logo />
+            <Image
+              src={LOGO_SRC}
+              alt="BetaLyfe"
+              width={600}
+              height={156}
+              priority
+              className="h-8 w-auto"
+            />
           </a>
 
           {/* Desktop navigation */}
@@ -90,9 +100,13 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
             <h2 id="mobile-menu-title" className="sr-only">
               Site menu
             </h2>
-            <span className="text-charcoal-deep">
-              <Logo />
-            </span>
+            <Image
+              src={LOGO_SRC}
+              alt="BetaLyfe"
+              width={600}
+              height={156}
+              className="h-8 w-auto"
+            />
             <button
               type="button"
               aria-label="Close menu"
