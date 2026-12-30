@@ -100,13 +100,16 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
             <h2 id="mobile-menu-title" className="sr-only">
               Site menu
             </h2>
-            <Image
-              src={LOGO_SRC}
-              alt="BetaLyfe"
-              width={600}
-              height={156}
-              className="h-8 w-auto"
-            />
+            {/* Logo is cream-on-transparent, so give it a dark chip on the cream drawer */}
+            <span className="inline-flex items-center rounded-[4px] bg-charcoal-deep px-3 py-2">
+              <Image
+                src={LOGO_SRC}
+                alt="BetaLyfe"
+                width={600}
+                height={156}
+                className="h-7 w-auto"
+              />
+            </span>
             <button
               type="button"
               aria-label="Close menu"
