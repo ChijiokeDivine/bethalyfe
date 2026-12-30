@@ -33,7 +33,7 @@ export function SiteFooter({ linkPrefix = "" }: { linkPrefix?: string }) {
             id="footer-title"
             className="mt-14 max-w-[720px] text-[length:clamp(2.3rem,1.15rem+3.6vw,4.05rem)] leading-[0.97] font-normal tracking-[-0.022em] text-balance text-white lg:mt-20"
           >
-            Healthcare that fits in your browser.
+            Healthcare that fits in your device.
           </h2>
 
           <div className="mt-14 grid gap-10 lg:grid-cols-12 lg:gap-x-8">
