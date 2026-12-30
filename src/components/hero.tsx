@@ -97,7 +97,7 @@ export function Hero() {
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
         >
-          <source src="/videos/hero.mp4" type="video/mp4" />
+          <source src="/videos/8375456-hd_2048_1080_25fps.mp4" type="video/mp4" />
         </video>
         <div className="hero-scrim absolute inset-0" aria-hidden="true" />
       </div>

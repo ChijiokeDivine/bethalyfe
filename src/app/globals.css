@@ -669,13 +669,15 @@
 
   /* Media scrims — derived from the scrim token, never raw rgba in components */
   .hero-scrim {
-    background: linear-gradient(
-      to bottom,
-      color-mix(in oklab, var(--color-scrim) 62%, transparent) 0%,
-      color-mix(in oklab, var(--color-scrim) 34%, transparent) 34%,
-      color-mix(in oklab, var(--color-scrim) 34%, transparent) 64%,
-      color-mix(in oklab, var(--color-scrim) 56%, transparent) 100%
-    );
+    background:
+      linear-gradient(
+        to bottom,
+        color-mix(in oklab, var(--color-scrim) 62%, transparent) 0%,
+        color-mix(in oklab, var(--color-scrim) 34%, transparent) 34%,
+        color-mix(in oklab, var(--color-scrim) 34%, transparent) 64%,
+        color-mix(in oklab, var(--color-scrim) 56%, transparent) 100%
+      ),
+      color-mix(in oklab, var(--color-scrim) 38%, transparent);
   }
   .panel-scrim {
     background:

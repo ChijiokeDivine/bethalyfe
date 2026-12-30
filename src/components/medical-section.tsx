@@ -40,7 +40,7 @@ export function MedicalSection() {
       {/* Desktop portrait layer — pinned to the same composition as the reference */}
       <div className="pointer-events-none absolute top-[108px] left-[17%] hidden h-[1125px] w-[68%] lg:block">
         <Image
-          src="/images/medical-woman.webp"
+          src="/images/Man in Modern Office-Photoroom.png"
           alt=""
           aria-hidden="true"
           fill
@@ -113,7 +113,7 @@ export function MedicalSection() {
         <div className="lg:hidden">
           <div className="relative mx-auto -mb-10 w-full max-w-[360px] sm:max-w-[420px]">
             <Image
-              src="/images/medical-woman.webp"
+              src="/images/Man in Modern Office-Photoroom.png"
               alt="Smiling Good Life patient holding a foam roller and her phone"
               width={1037}
               height={1448}

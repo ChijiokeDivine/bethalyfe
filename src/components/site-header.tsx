@@ -12,7 +12,7 @@ const NAV_LINKS = [
 ];
 
 /* -------------------------------------------------------------------------- */
-/* Header — floating glass bar (904 × 54, 13px from the top, centred)          */
+/* Header — floating glass bar (760 × 54, 13px from the top, centred)          */
 /* -------------------------------------------------------------------------- */
 
 export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
@@ -21,7 +21,7 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
 
   return (
     <header className="on-dark fixed inset-x-0 top-0 z-50 text-white">
-      <div className="relative mx-auto mt-[13px] h-[54px] w-[min(904px,calc(100vw-32px))]">
+      <div className="relative mx-auto mt-[13px] h-[54px] w-[min(760px,calc(100vw-32px))]">
         {/* Frosted glass shell — dark-tinted so white labels stay AA over cream sections */}
         <div
           aria-hidden="true"

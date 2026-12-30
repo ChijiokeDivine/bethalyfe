@@ -19,7 +19,7 @@ export function IntroSection() {
       {/* Mobile / tablet: the still-life sits in normal flow above the copy */}
       <div className="relative lg:hidden">
         <Image
-          src="/images/intro-scene.png"
+          src="/images/pexels-polina-tankilevitch-7382381.png"
           alt="Good Life treatment boxes, vials and a pump bottle arranged on a warm cream backdrop"
           width={1600}
           height={1395}
@@ -34,7 +34,7 @@ export function IntroSection() {
         className="pointer-events-none absolute inset-x-0 -top-16 hidden lg:block"
       >
         <Image
-          src="/images/intro-scene.png"
+          src="/images/pexels-polina-tankilevitch-7382381.png"
           alt=""
           width={1600}
           height={1395}
