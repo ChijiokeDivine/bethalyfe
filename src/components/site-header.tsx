@@ -70,7 +70,7 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
             <a
               href={`${linkPrefix}#footer`}
               data-join-modal
-              className="mr-[1.5px] hidden h-[51px] items-center justify-center gap-2 rounded-[2px] bg-sage px-6 text-[16px] leading-none font-medium text-white transition-colors duration-150 ease-standard hover:bg-sage-strong sm:inline-flex"
+              className="mr-[1.5px] hidden h-[51px] items-center justify-center gap-2 rounded-[2px] bg-charcoal-deep px-6 text-[16px] leading-none font-medium text-white transition-colors duration-150 ease-standard hover:bg-scrim sm:inline-flex"
             >
               <User aria-hidden="true" className="size-3.5" strokeWidth={1.6} />
               Join beta
@@ -141,7 +141,7 @@ export function SiteHeader({ linkPrefix = "" }: { linkPrefix?: string }) {
               href={`${linkPrefix}#footer`}
               data-join-modal
               onClick={closeMobile}
-              className="btn btn-sage w-full"
+              className="btn btn-dark w-full"
             >
               <User aria-hidden="true" className="size-4" strokeWidth={1.6} />
               Join beta

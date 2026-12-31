@@ -5,6 +5,21 @@ export const metadata: Metadata = {
   title: "Terms of service — BetaLyfe",
   description:
     "The terms that cover your use of the BetaLyfe website and video consultations.",
+  openGraph: {
+    title: "Terms of service — BetaLyfe",
+    description:
+      "The terms that cover your use of the BetaLyfe website and video consultations.",
+    type: "website",
+    siteName: "BetaLyfe",
+    images: [
+      {
+        url: "/images/favicon.png",
+        width: 890,
+        height: 796,
+        alt: "BetaLyfe — a doctor on video. No waiting room.",
+      },
+    ],
+  },
 };
 
 const SECTIONS: LegalSection[] = [

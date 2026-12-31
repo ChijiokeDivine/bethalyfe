@@ -37,7 +37,22 @@ export const metadata: Metadata = {
     description:
       "Video doctor visits for everyday care, starting with general practice. Clear prices, no waiting room.",
     type: "website",
-    images: [{ url: "/images/hero-poster.jpg", width: 1600, height: 900 }],
+    siteName: "BetaLyfe",
+    images: [
+      {
+        url: "/images/favicon.png",
+        width: 890,
+        height: 796,
+        alt: "BetaLyfe — a doctor on video. No waiting room.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BetaLyfe — A doctor on video. No waiting room.",
+    description:
+      "Video doctor visits for everyday care, starting with general practice. Clear prices, no waiting room.",
+    images: ["/images/favicon.png"],
   },
 };
 
