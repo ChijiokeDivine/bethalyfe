@@ -13,12 +13,20 @@ export const metadata: Metadata = {
     siteName: "BetaLyfe",
     images: [
       {
-        url: "/images/favicon.png",
-        width: 890,
-        height: 796,
-        alt: "BetaLyfe — a doctor on video. No waiting room.",
+        url: "/images/og.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "BetaLyfe wordmark on a textured green background.",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms of service — BetaLyfe",
+    description:
+      "The terms that cover your use of the BetaLyfe website and video consultations.",
+    images: ["/images/og.jpg"],
   },
 };
 

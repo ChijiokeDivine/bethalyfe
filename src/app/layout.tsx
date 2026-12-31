@@ -24,10 +24,17 @@ const fraunces = Fraunces({
   display: "swap",
 });
 
+function getSiteUrl() {
+  if (process.env.NEXT_PUBLIC_SITE_URL) return process.env.NEXT_PUBLIC_SITE_URL;
+  // Vercel exposes these automatically, so og:image URLs stay absolute in production
+  if (process.env.VERCEL_PROJECT_PRODUCTION_URL)
+    return `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+  if (process.env.VERCEL_URL) return `https://${process.env.VERCEL_URL}`;
+  return "http://localhost:3000";
+}
+
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ),
+  metadataBase: new URL(getSiteUrl()),
   title: "BetaLyfe — A doctor on video. No waiting room.",
   description:
     "BetaLyfe is a video-first telehealth clinic for consultations with MDCN-licensed Nigerian doctors. General practice and follow-up care, twenty unhurried minutes, notes the same day.",
@@ -40,10 +47,11 @@ export const metadata: Metadata = {
     siteName: "BetaLyfe",
     images: [
       {
-        url: "/images/favicon.png",
-        width: 890,
-        height: 796,
-        alt: "BetaLyfe — a doctor on video. No waiting room.",
+        url: "/images/og.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "BetaLyfe wordmark on a textured green background.",
       },
     ],
   },
@@ -52,7 +60,7 @@ export const metadata: Metadata = {
     title: "BetaLyfe — A doctor on video. No waiting room.",
     description:
       "Video doctor visits for everyday care, starting with general practice. Clear prices, no waiting room.",
-    images: ["/images/favicon.png"],
+    images: ["/images/og.jpg"],
   },
 };
 
