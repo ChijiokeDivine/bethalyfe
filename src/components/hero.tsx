@@ -114,7 +114,7 @@ export function Hero() {
         <a
           href="#footer"
           data-join-modal
-          className="btn btn-dark hero-enter mt-5 h-[45px] ring-1 ring-white/20"
+          className="btn btn-sage hero-enter mt-5 h-[45px] ring-1 ring-white/20"
           style={{ "--enter-delay": "120ms" } as CSSProperties}
         >
           <ArrowIcon />
