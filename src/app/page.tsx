@@ -31,7 +31,7 @@ export default function Home() {
           title="General Practice"
           tone="dark"
           accent="sage"
-          background="/images/weight-bg.webp"
+          background="/images/pexels-mart-production-8846270.jpg"
           description="Everyday, non-emergency care by video with a licensed Nigerian doctor. Fever, malaria, infections, pain and repeat prescriptions, handled without the trip."
           products={WEIGHT_LOSS_PRODUCTS}
           subLead="See a doctor"
