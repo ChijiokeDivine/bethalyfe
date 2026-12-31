@@ -24,11 +24,11 @@
   --color-ink-strong: #111111;
   --color-ink: #333333;
   --color-ink-subtle: #6b6b6b;
-  /* Primary is aligned to the landing clone's sage accent — 4.86:1 on cream */
-  --color-primary: #5e784f;
-  --color-primary-hover: #4f6844;
+  /* Primary is the brand green sampled from the brand-scheme reference — 4.76:1 on cream */
+  --color-primary: #3a8131;
+  --color-primary-hover: #2f6b27;
   --color-on-primary: #ffffff;
-  --color-link: #5e784f;
+  --color-link: #3a8131;
   --color-inverse: #111111;
   --color-inverse-hover: #2b2b2b;
   --color-on-inverse: #ffffff;
@@ -467,21 +467,21 @@
 /* -------------------------------------------------------------------------- */
 
 @theme static {
-  --color-cream: #fffef8;
-  --color-cream-2: #f8f7f1;
+  --color-cream: #fdfff4;
+  --color-cream-2: #f3f7e9;
   --color-charcoal: #323232;
   --color-charcoal-deep: #222222;
   --color-ink-warm: #57544d;
   --color-ink-muted: #6b6860;
-  --color-sage: #5e784f;
-  --color-sage-strong: #4f6844;
-  --color-sage-bright: #6a835e;
+  --color-sage: #3a8131;
+  --color-sage-strong: #2f6b27;
+  --color-sage-bright: #4a9a40;
   --color-clay: #96643f;
   --color-clay-strong: #7e5333;
   --color-clay-bright: #b07c56; /* clay for large text on cream (3.5:1, large only) */
   --color-clay-peach: #b6835d; /* daily-wellness button fill — 4.84:1 with charcoal-deep text */
   --color-clay-peach-hover: #b27e58;
-  --color-sage-soft: #c3d8b5; /* sage for text on charcoal */
+  --color-sage-soft: #b3d6ac; /* brand green tint for text on charcoal (8.0:1) */
   --color-clay-soft: #f3c7ad; /* clay for status text on charcoal */
   --color-hairline-warm: #e4e0d4;
   --color-scrim: #120e09;
@@ -728,7 +728,7 @@
   }
   @media (prefers-reduced-transparency: reduce) {
     .proof-card {
-      background: rgb(255 254 248 / 0.92);
+      background: rgb(253 255 244 / 0.92);
       -webkit-backdrop-filter: none;
       backdrop-filter: none;
     }
